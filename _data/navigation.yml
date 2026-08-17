@@ -9,8 +9,8 @@ main:
   - title: "Publications"
     url: "/#publications"
 
-  - title: "Projects"
-    url: "/projects/"
+  - title: "Open Source"
+    url: "/#open-source"
 
   - title: "Awards"
     url: "/#honors-and-awards"
