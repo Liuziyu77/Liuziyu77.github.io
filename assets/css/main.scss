@@ -179,14 +179,6 @@ h2:before,
   gap: 1rem;
   padding: 1.2rem 0;
   border-bottom: 1px solid #e8ecee;
-
-  &--featured {
-    border-left: 3px solid $accent-teal;
-
-    .pub-year {
-      padding-left: 0.75rem;
-    }
-  }
 }
 
 .pub-year {
@@ -245,8 +237,7 @@ h2:before,
   vertical-align: 0.06rem;
 }
 
-.pub-links,
-.project-card__links {
+.pub-links {
   display: flex;
   flex-wrap: wrap;
   gap: 0.6rem;
@@ -263,8 +254,7 @@ h2:before,
   }
 }
 
-.pub-links,
-.project-card__links {
+.pub-links {
   align-items: center;
 
   .star-badge {
@@ -292,51 +282,24 @@ h2:before,
   white-space: nowrap;
 }
 
-.project-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
+.project-list {
   margin-top: 0.9rem;
+  border-top: 1px solid #d8dee2;
 }
 
-.project-card {
+.project-item {
   min-width: 0;
-  overflow: hidden;
-  background: #fff;
-  border: 1px solid #d8dee2;
-  border-radius: 6px;
+  padding: 1rem 0;
+  border-bottom: 1px solid #e8ecee;
 
-  &__image {
-    display: block;
-    background: #f2f4f4;
-    border-bottom: 1px solid #d8dee2;
+  h3 {
+    margin: 0.12rem 0 0.3rem;
+    color: #1e2a33;
+    font-size: 1rem;
+    line-height: 1.4;
 
-    img {
-      display: block;
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      object-fit: contain;
-    }
-  }
-
-  &__body {
-    padding: 0.9rem 1rem 1rem;
-
-    h3 {
-      margin: 0.12rem 0 0.45rem;
-      font-size: 1rem;
-
-      a {
-        text-decoration: none;
-      }
-    }
-
-    > p:not(.project-card__meta):not(.project-card__links) {
-      min-height: 4.3em;
-      margin-bottom: 0.65rem;
-      color: $muted-ink;
-      font-size: 0.88rem;
-      line-height: 1.5;
+    > a {
+      text-decoration: none;
     }
   }
 
@@ -345,6 +308,13 @@ h2:before,
     color: $accent-rust;
     font-size: 0.74rem !important;
     font-weight: 800;
+  }
+
+  &__description {
+    margin: 0;
+    color: $muted-ink;
+    font-size: 0.88rem !important;
+    line-height: 1.5;
   }
 }
 
@@ -357,21 +327,5 @@ h2:before,
   .publication-item {
     grid-template-columns: 1fr;
     gap: 0.25rem;
-
-    &--featured {
-      padding-left: 0.75rem;
-
-      .pub-year {
-        padding-left: 0;
-      }
-    }
-  }
-
-  .project-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .project-card__body > p:not(.project-card__meta):not(.project-card__links) {
-    min-height: 0;
   }
 }

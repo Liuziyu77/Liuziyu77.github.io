@@ -95,7 +95,7 @@ My current research focuses on **recursive self-improvement (RSI)**, **agent har
 <h2 id="rl-reward-models">🎯 RL &amp; Reward Models</h2>
 
 <div class="publication-list">
-  <article class="publication-item publication-item--featured">
+  <article class="publication-item">
     <div class="pub-year">2026</div>
     <div class="pub-content">
       <h3>Visual-ERM: Reward Modeling for Visual Equivalence <span class="pub-role">First Author</span> <span class="pub-links pub-links--inline"><a href="https://arxiv.org/abs/2603.13224">Paper</a><a class="star-badge" href="https://github.com/InternLM/Visual-ERM" aria-label="Open Visual-ERM on GitHub"><img src="https://img.shields.io/github/stars/InternLM/Visual-ERM?style=social&amp;logo=github&amp;label=Stars" alt="Visual-ERM GitHub stars"></a></span></h3>
@@ -213,51 +213,35 @@ My current research focuses on **recursive self-improvement (RSI)**, **agent har
 
 <p class="section-intro">Independent developer tools and Agent Skills. Publication code remains organized with the corresponding papers above.</p>
 
-<div class="project-grid">
-  <article class="project-card">
-    <a class="project-card__image" href="/ClaudeScope/"><img src="/images/claudescope_assets/img1.jpg" alt="ClaudeScope session timeline and analytics dashboard"></a>
-    <div class="project-card__body">
-      <p class="project-card__meta">Developer Tool · 2026 <span class="project-role">Project Lead</span></p>
-      <h3><a href="/ClaudeScope/">ClaudeScope</a></h3>
-      <p>Parse and visualize Claude Code session trajectories, token usage, tool calls, timing, and failures.</p>
-      <p class="project-card__links"><a href="/ClaudeScope/">Project page</a><a class="star-badge" href="https://github.com/Liuziyu77/ClaudeScope" aria-label="Open ClaudeScope on GitHub"><img src="https://img.shields.io/github/stars/Liuziyu77/ClaudeScope?style=social&amp;logo=github&amp;label=Stars" alt="ClaudeScope GitHub stars"></a></p>
-    </div>
+<div class="project-list">
+  <article class="project-item">
+    <p class="project-item__meta">Developer Tool · 2026</p>
+    <h3><a href="/ClaudeScope/">ClaudeScope</a> <span class="project-role">Project Lead</span> <span class="pub-links pub-links--inline"><a href="/ClaudeScope/">Project</a><a class="star-badge" href="https://github.com/Liuziyu77/ClaudeScope" aria-label="Open ClaudeScope on GitHub"><img src="https://img.shields.io/github/stars/Liuziyu77/ClaudeScope?style=social&amp;logo=github&amp;label=Stars" alt="ClaudeScope GitHub stars"></a></span></h3>
+    <p class="project-item__description">Parse and visualize Claude Code session trajectories, token usage, tool calls, timing, and failures.</p>
   </article>
 
-  <article class="project-card">
-    <a class="project-card__image" href="/gene-skill/"><img src="/images/gene_skill_logo_v3.svg" alt="gene.skill genetic recombination framework"></a>
-    <div class="project-card__body">
-      <p class="project-card__meta">Agent Skill · 2026 <span class="project-role">Project Lead</span></p>
-      <h3><a href="/gene-skill/">gene.skill</a></h3>
-      <p>Extract, recombine, and mutate capability genes from existing Agent Skills to create new composite skills.</p>
-      <p class="project-card__links"><a href="/gene-skill/">Project page</a><a class="star-badge" href="https://github.com/Liuziyu77/gene-skill" aria-label="Open gene.skill on GitHub"><img src="https://img.shields.io/github/stars/Liuziyu77/gene-skill?style=social&amp;logo=github&amp;label=Stars" alt="gene.skill GitHub stars"></a></p>
-    </div>
+  <article class="project-item">
+    <p class="project-item__meta">Agent Skill · 2026</p>
+    <h3><a href="/gene-skill/">gene.skill</a> <span class="project-role">Project Lead</span> <span class="pub-links pub-links--inline"><a href="/gene-skill/">Project</a><a class="star-badge" href="https://github.com/Liuziyu77/gene-skill" aria-label="Open gene.skill on GitHub"><img src="https://img.shields.io/github/stars/Liuziyu77/gene-skill?style=social&amp;logo=github&amp;label=Stars" alt="gene.skill GitHub stars"></a></span></h3>
+    <p class="project-item__description">Extract, recombine, and mutate capability genes from existing Agent Skills to create new composite skills.</p>
   </article>
 
-  <article class="project-card">
-    <a class="project-card__image" href="https://github.com/Liuziyu77/AnythingAtlas"><img src="https://opengraph.githubassets.com/1/Liuziyu77/AnythingAtlas" alt="AnythingAtlas GitHub repository preview"></a>
-    <div class="project-card__body">
-      <p class="project-card__meta">Agent Skill · 2026 <span class="project-role">Project Lead</span></p>
-      <h3><a href="https://github.com/Liuziyu77/AnythingAtlas">AnythingAtlas</a></h3>
-      <p>Turn scattered resources into a curated map and personalized learning path for any unfamiliar topic.</p>
-      <p class="project-card__links"><a class="star-badge" href="https://github.com/Liuziyu77/AnythingAtlas" aria-label="Open AnythingAtlas on GitHub"><img src="https://img.shields.io/github/stars/Liuziyu77/AnythingAtlas?style=social&amp;logo=github&amp;label=Stars" alt="AnythingAtlas GitHub stars"></a></p>
-    </div>
+  <article class="project-item">
+    <p class="project-item__meta">Agent Skill · 2026</p>
+    <h3><a href="https://github.com/Liuziyu77/AnythingAtlas">AnythingAtlas</a> <span class="project-role">Project Lead</span> <span class="pub-links pub-links--inline"><a class="star-badge" href="https://github.com/Liuziyu77/AnythingAtlas" aria-label="Open AnythingAtlas on GitHub"><img src="https://img.shields.io/github/stars/Liuziyu77/AnythingAtlas?style=social&amp;logo=github&amp;label=Stars" alt="AnythingAtlas GitHub stars"></a></span></h3>
+    <p class="project-item__description">Turn scattered resources into a curated map and personalized learning path for any unfamiliar topic.</p>
   </article>
 
-  <article class="project-card">
-    <a class="project-card__image" href="https://github.com/Liuziyu77/Soda"><img src="https://opengraph.githubassets.com/1/Liuziyu77/Soda" alt="SODA GitHub repository preview"></a>
-    <div class="project-card__body">
-      <p class="project-card__meta">RAG System · 2024 <span class="project-role">Project Lead</span></p>
-      <h3><a href="https://github.com/Liuziyu77/Soda">SODA</a></h3>
-      <p>Search, organize, and discover information across the web and private local knowledge bases.</p>
-      <p class="project-card__links"><a class="star-badge" href="https://github.com/Liuziyu77/Soda" aria-label="Open SODA on GitHub"><img src="https://img.shields.io/github/stars/Liuziyu77/Soda?style=social&amp;logo=github&amp;label=Stars" alt="SODA GitHub stars"></a></p>
-    </div>
+  <article class="project-item">
+    <p class="project-item__meta">RAG System · 2024</p>
+    <h3><a href="https://github.com/Liuziyu77/Soda">SODA</a> <span class="project-role">Project Lead</span> <span class="pub-links pub-links--inline"><a class="star-badge" href="https://github.com/Liuziyu77/Soda" aria-label="Open SODA on GitHub"><img src="https://img.shields.io/github/stars/Liuziyu77/Soda?style=social&amp;logo=github&amp;label=Stars" alt="SODA GitHub stars"></a></span></h3>
+    <p class="project-item__description">Search, organize, and discover information across the web and private local knowledge bases.</p>
   </article>
 </div>
 
 # 🏆 Honors and Awards
 
-- *2025*, Zhang Liangqi Scholarship, Shanghai Jiao Tong University.
+- *2025.09*, Zhang Liangqi Scholarship, Shanghai Jiao Tong University.
 - *2024.06*, Excellent Bachelor's Thesis and Outstanding Undergraduate Graduate.
 - *2023.07*, Meritorious Award, Mathematical Contest in Modeling and Interdisciplinary Contest in Modeling (MCM/ICM), COMAP. [View certificate (PDF)](/images/美赛M奖.pdf)
 - *2022.05*, National Second Prize, China Undergraduate Mathematical Contest in Modeling (CUMCM), CSIAM. [View certificate (PDF)](/images/数模国赛.pdf)
