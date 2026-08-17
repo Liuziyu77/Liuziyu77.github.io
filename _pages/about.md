@@ -3,125 +3,231 @@ permalink: /
 title: ""
 excerpt: ""
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
+<span class="anchor" id="about-me"></span>
 
-<span class='anchor' id='about-me'></span>
+<div class="intro-block" markdown="1">
 
-I am currently a Ph.D. student at Shanghai Jiao Tong University (SJTU) under the supervision of <a href='https://scholar.google.com/citations?user=GMzzRRUAAAAJ&hl=en'>Prof. Dahua Lin</a>. I am currently conducting my research at the Shanghai AI Laboratory, where I am jointly advised by <a href='https://yuhangzang.github.io/'>Yuhang Zang</a> and <a href='https://myownskyw7.github.io/'>Jiaqi Wang</a>. My research focuses on Multimodal Large Language Models, Reinforcement Fine-Tuning and Reinforcement Learning, AI Agent, and Reward Model.
+I am a Ph.D. student at Shanghai Jiao Tong University (SJTU), advised by [Prof. Dahua Lin](https://scholar.google.com/citations?user=GMzzRRUAAAAJ&hl=en). I conduct my research at Shanghai AI Laboratory, where I am jointly advised by [Yuhang Zang](https://yuhangzang.github.io/) and [Jiaqi Wang](https://myownskyw7.github.io/).
 
+My research focuses on **multimodal large language models**, **AI agents**, **reinforcement learning**, and **reward models**. I am particularly interested in building agents that learn from interaction, use tools, and improve through reliable feedback.
 
-
-# 🔥 News
-- [2026-03-25] We release the <a href='https://github.com/InternLM/WildClawBench'>WildClawBench</a>.
-- [2026-02-21] One paper, ARM-Thinker, is accepted by CVPR 2026.
-- [2025-12-09] One paper, RAR, is accepted by IEEE Transactions on Image Processing.
-- [2025-06-26] One paper, Visual-RFT, is accepted by ICCV 2025.
-- [2025-05-14] One paper, InternLM-XComposer2.5-Reward, is accepted by ACL 2025 Finding.
-- [2025-01-23] One paper, MIA-DPO, is accepted by ICLR2025.
-- [2024-10-24] One paper, "MIA-DPO: Multi-Image Augmented Direct Preference Optimization For Large Vision-Language Models," has been rated as the Huggingface **"#1 Paper of the Day"**.
-- [2024-09-28] Two papers, MMDU and MMLONGBENCH-DOC(spotlight), are accepted by NeurIPS2024.
-- [2024-06-18] One paper, "MMDU: A Multi-Turn Multi-Image Dialog Understanding Benchmark and Instruction-Tuning Dataset for LVLMs," has been rated as the Huggingface **"#1 Paper of the Day"**.
-- [2024-06] We are organizing the Visual Perception via Learning in an Open World: The 4th Workshop on Open World Vision and the V3Det Challenge at CVPR 2024.
-
-
-# 📝 Selected Publications 
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge"></div><img src='images/Visual-ARFT.png' alt="Visual-RFT" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Visual-ARFT: Visual Agentic Reinforcement Fine-Tuning](https://github.com/Liuziyu77/Visual-RFT/tree/main/Visual-ARFT)
-
-***Ziyu Liu***, Yuhang Zang, Yushan Zou, Zijian Liang, Xiaoyi Dong, Yuhang Cao, Haodong Duan, Dahua Lin, Jiaqi Wang
-
-<span> This work highlights the effectiveness of Visual Agentic Reinforcement Fine-Tuning (Visual-ARFT) for enabling flexible and adaptive reasoning abilities for Large Vision-Language Models (LVLMs). With Visual-ARFT, open-source LVLMs gain the ability to browse websites for real-time information updates and write code to manipulate and analyze input images through cropping, rotation, and other image processing techniques. We also present a Multi-modal Agentic Tool Bench (MAT) with two settings (MAT-Search and MAT-Coding) designed to evaluate LVLMs’ agentic search and coding abilities.</span>
-
-[**Github** ![](https://img.shields.io/github/stars/Liuziyu77/Visual-RFT)](https://github.com/Liuziyu77/Visual-RFT)
-</div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge"></div><img src='images/Visual-RFT.png' alt="Visual-RFT" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Visual-RFT: Visual Reinforcement Fine-Tuning](https://github.com/Liuziyu77/Visual-RFT)***[Accepted by ICCV2025!]***
-
-***Ziyu Liu***, Zeyi Sun, Yuhang Zang, Xiaoyi Dong, Yuhang Cao, Haodong Duan, Dahua Lin, Jiaqi Wang
-
-<span> We introduce Visual Reinforcement Fine-tuning (Visual-RFT), the first comprehensive adaptation of Deepseek-R1's RL strategy to the multimodal field. We use the Qwen2-VL-2/7B model as our base model and design a rule-based verifiable reward, which is integrated into a GRPO-based reinforcement fine-tuning framework to enhance the performance of LVLMs across various visual perception tasks.</span>
-
-[**Github** ![](https://img.shields.io/github/stars/Liuziyu77/Visual-RFT)](https://github.com/Liuziyu77/Visual-RFT)
-</div>
+<div class="research-topics" aria-label="Research interests">
+  <span>Multimodal LLMs</span>
+  <span>AI Agents</span>
+  <span>Reinforcement Learning</span>
+  <span>Reward Models</span>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge"></div><img src='images/MIA-DPO.png' alt="MIA-DPO" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+# News
 
-[MIA-DPO: Multi-Image Augmented Direct Preference Optimization For Large Vision-Language Models](https://arxiv.org/abs/2410.17637)***[Accepted by ICLR2025!]***
-
-***Ziyu Liu***, Yuhang Zang, Xiaoyi Dong, Pan Zhang, Yuhang Cao, Haodong Duan, Conghui He, Yuanjun Xiong, Dahua Lin, Jiaqi Wang
-
-<span> We present Multi-Image Augmented Direct Preference Optimization (MIA-DPO), a visual preference alignment approach that effectively handles multi-image inputs. We use attention values to identify and filter out rejected responses the model may have mistakenly focused on...</span>
-
-[**Github** ![](https://img.shields.io/github/stars/Liuziyu77/MIA-DPO)](https://github.com/Liuziyu77/MIA-DPO)
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge"></div><img src='images/MMDU.png' alt="MMDU" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[MMDU: A Multi-Turn Multi-Image Dialog Understanding Benchmark and Instruction-Tuning Dataset for LVLMs](https://arxiv.org/abs/2406.11833) ***[Accepted by NeurIPS2024!]***
-
-***Ziyu Liu***, Tao Chu, Yuhang Zang, Xilin Wei, Xiaoyi Dong, Pan Zhang, Zijian Liang, Yuanjun Xiong, Yu Qiao, Dahua Lin, Jiaqi Wang
-
-<span> We introduce MMDU, a comprehensive benchmark, and MMDU-45k, a large-scale instruction tuning dataset, designed to evaluate and improve LVLMs' abilities in multi-turn and multi-image conversations.Our benchmark showcases a conversational setting with a maximum of 20 images and 17 turns. With a maximum of 18k text+image tokens, MMDU evaluates the capacity of LVLMs to process and comprehend extended contextual information with a long context history.</span>
-
-[**Github** ![](https://img.shields.io/github/stars/Liuziyu77/MMDU)](https://github.com/Liuziyu77/MMDU)
-</div>
+<div class="news-list">
+  <div class="news-item"><time datetime="2026-05">2026.05</time><p><strong>SEAgent</strong> is accepted by ICML 2026.</p></div>
+  <div class="news-item"><time datetime="2026-03-25">2026.03</time><p>We release <a href="https://github.com/InternLM/WildClawBench">WildClawBench</a>, a benchmark for real-world, long-horizon agent evaluation.</p></div>
+  <div class="news-item"><time datetime="2026-03-15">2026.03</time><p>We release <a href="https://github.com/InternLM/Visual-ERM">Visual-ERM</a> and VisualCritic-RewardBench.</p></div>
+  <div class="news-item"><time datetime="2026-02-21">2026.02</time><p><strong>ARM-Thinker</strong> is accepted by CVPR 2026.</p></div>
+  <div class="news-item"><time datetime="2025-12-09">2025.12</time><p><strong>RAR</strong> is accepted by IEEE Transactions on Image Processing.</p></div>
+  <div class="news-item"><time datetime="2025-09-26">2025.09</time><p>We release <a href="https://arxiv.org/abs/2509.22624">SPARK</a>, a policy and reward co-evolving framework.</p></div>
+  <div class="news-item"><time datetime="2025-08-27">2025.08</time><p>We release <a href="https://arxiv.org/abs/2508.20096">CODA</a>, a dual-brain computer-use agent.</p></div>
+  <details class="news-archive">
+    <summary>Earlier news</summary>
+    <div class="news-item"><time datetime="2025-06-26">2025.06</time><p><strong>Visual-RFT</strong> is accepted by ICCV 2025.</p></div>
+    <div class="news-item"><time datetime="2025-05-14">2025.05</time><p><strong>InternLM-XComposer2.5-Reward</strong> is accepted by Findings of ACL 2025.</p></div>
+    <div class="news-item"><time datetime="2025-01-23">2025.01</time><p><strong>MIA-DPO</strong> is accepted by ICLR 2025.</p></div>
+    <div class="news-item"><time datetime="2024-09-28">2024.09</time><p><strong>MMDU</strong> and <strong>MMLongBench-Doc</strong> (Spotlight) are accepted by NeurIPS 2024.</p></div>
+  </details>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge"></div><img src='images/RAR.png' alt="RAR" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+# Publications
 
-[RAR:Retrieving And Ranking Augmented MLLMs for Visual Recognition](https://arxiv.org/abs/2403.13805)***[Accepted by IEEE Transactions on Image Processing]***
+<nav class="publication-nav" aria-label="Publication categories">
+  <a href="#agents">Agents</a>
+  <a href="#rl-reward-models">RL &amp; Reward Models</a>
+  <a href="#other-publications">Other</a>
+</nav>
 
-***Ziyu Liu***, Zeyi Sun, Yuhang Zang, Wei Li, Pan Zhang, Xiaoyi Dong, Yuanjun Xiong, Dahua Lin, Jiaqi Wang
+<h2 id="agents">Agents</h2>
 
-<span> Combining retrieving and ranking with multi-modal large language models to revolutionize perception tasks such as fine-grained recognition, zero-shot image recognition, and few-shot object recognition. Our method opens up new avenues for research in augmenting the MLLM’s abilities with the retrieving-augmented solution and could be beneficial for other tasks such as reasoning and generation in future works.</span>
+<div class="publication-list">
+  <article class="publication-item">
+    <div class="pub-year">2026</div>
+    <div class="pub-content">
+      <h3>WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation</h3>
+      <p class="pub-authors">Shuangrui Ding*, Xuanlang Dai*, Long Xing*, Shengyuan Ding, <strong>Ziyu Liu</strong>, Jingyi Yang, Penghui Yang, Zhixiong Zhang, Xilin Wei, Xinyu Fang, et al.</p>
+      <p class="pub-summary">An in-the-wild benchmark for evaluating long-horizon agents in realistic OpenClaw environments.</p>
+      <p class="pub-links"><a href="https://arxiv.org/abs/2605.10912">Paper</a><a href="https://github.com/InternLM/WildClawBench">Code</a><a class="star-badge" href="https://github.com/InternLM/WildClawBench/stargazers" aria-label="View WildClawBench stargazers"><img src="https://img.shields.io/github/stars/InternLM/WildClawBench?style=flat&amp;logo=github&amp;label=stars&amp;color=0f766e" alt="WildClawBench GitHub stars"></a></p>
+    </div>
+  </article>
 
-[**Github** ![](https://img.shields.io/github/stars/Liuziyu77/RAR)](https://github.com/Liuziyu77/RAR)
+  <article class="publication-item">
+    <div class="pub-year">ICML 2026</div>
+    <div class="pub-content">
+      <h3>SEAgent: Self-Evolving Computer Use Agent with Autonomous Learning from Experience</h3>
+      <p class="pub-authors">Zeyi Sun, <strong>Ziyu Liu</strong>, Yuhang Zang, Yuhang Cao, Xiaoyi Dong, Tong Wu, Dahua Lin, Jiaqi Wang</p>
+      <p class="pub-summary">A computer-use agent that autonomously learns novel software through curriculum generation, experience, and reinforcement learning.</p>
+      <p class="pub-links"><a href="https://arxiv.org/abs/2508.04700">Paper</a><a href="https://github.com/SunzeY/SEAgent">Code</a><a class="star-badge" href="https://github.com/SunzeY/SEAgent/stargazers" aria-label="View SEAgent stargazers"><img src="https://img.shields.io/github/stars/SunzeY/SEAgent?style=flat&amp;logo=github&amp;label=stars&amp;color=0f766e" alt="SEAgent GitHub stars"></a></p>
+    </div>
+  </article>
+
+  <article class="publication-item">
+    <div class="pub-year">2025</div>
+    <div class="pub-content">
+      <h3>CODA: Coordinating the Cerebrum and Cerebellum for a Dual-Brain Computer Use Agent with Decoupled Reinforcement Learning</h3>
+      <p class="pub-authors">Zeyi Sun, Yuhang Cao, Jianze Liang, Qiushi Sun, <strong>Ziyu Liu</strong>, Zhixiong Zhang, Yuhang Zang, Xiaoyi Dong, Kai Chen, Dahua Lin, Jiaqi Wang</p>
+      <p class="pub-summary">A trainable planner-executor framework for robust execution and generalization in scientific computing GUIs.</p>
+      <p class="pub-links"><a href="https://arxiv.org/abs/2508.20096">Paper</a><a href="https://github.com/OpenIXCLab/CODA">Code</a><a class="star-badge" href="https://github.com/OpenIXCLab/CODA/stargazers" aria-label="View CODA stargazers"><img src="https://img.shields.io/github/stars/OpenIXCLab/CODA?style=flat&amp;logo=github&amp;label=stars&amp;color=0f766e" alt="CODA GitHub stars"></a></p>
+    </div>
+  </article>
+
+  <article class="publication-item">
+    <div class="pub-year">2025</div>
+    <div class="pub-content">
+      <h3>Visual-ARFT: Visual Agentic Reinforcement Fine-Tuning <span class="pub-role">First Author</span></h3>
+      <p class="pub-authors"><strong>Ziyu Liu</strong>, Yuhang Zang, Yushan Zou, Zijian Liang, Xiaoyi Dong, Yuhang Cao, Haodong Duan, Dahua Lin, Jiaqi Wang</p>
+      <p class="pub-summary">Reinforcement fine-tuning that equips open-source LVLMs with web search and visual coding capabilities.</p>
+      <p class="pub-links"><a href="https://arxiv.org/abs/2505.14246">Paper</a><a href="https://github.com/Liuziyu77/Visual-RFT/tree/main/Visual-ARFT">Code</a><a class="star-badge" href="https://github.com/Liuziyu77/Visual-RFT/stargazers" aria-label="View Visual-RFT stargazers"><img src="https://img.shields.io/github/stars/Liuziyu77/Visual-RFT?style=flat&amp;logo=github&amp;label=stars&amp;color=0f766e" alt="Visual-RFT GitHub stars"></a></p>
+    </div>
+  </article>
 </div>
+
+<h2 id="rl-reward-models">RL &amp; Reward Models</h2>
+
+<div class="publication-list">
+  <article class="publication-item publication-item--featured">
+    <div class="pub-year">2026</div>
+    <div class="pub-content">
+      <h3>Visual-ERM: Reward Modeling for Visual Equivalence <span class="pub-role">First Author</span></h3>
+      <p class="pub-authors"><strong>Ziyu Liu</strong>, Shengyuan Ding, Xinyu Fang, Xuanlang Dai, Penghui Yang, Jianze Liang, Jiaqi Wang, Kai Chen, Dahua Lin, Yuhang Zang</p>
+      <p class="pub-summary">A multimodal generative reward model that evaluates vision-to-code outputs in rendered visual space with fine-grained, interpretable feedback.</p>
+      <p class="pub-links"><a href="https://arxiv.org/abs/2603.13224">Paper</a><a href="https://github.com/InternLM/Visual-ERM">Code</a><a class="star-badge" href="https://github.com/InternLM/Visual-ERM/stargazers" aria-label="View Visual-ERM stargazers"><img src="https://img.shields.io/github/stars/InternLM/Visual-ERM?style=flat&amp;logo=github&amp;label=stars&amp;color=0f766e" alt="Visual-ERM GitHub stars"></a></p>
+    </div>
+  </article>
+
+  <article class="publication-item">
+    <div class="pub-year">CVPR 2026</div>
+    <div class="pub-content">
+      <h3>ARM-Thinker: Reinforcing Multimodal Generative Reward Models with Agentic Tool Use and Visual Reasoning</h3>
+      <p class="pub-authors">Shengyuan Ding, Xinyu Fang, <strong>Ziyu Liu</strong>, Yuhang Zang, Yuhang Cao, Xiangyu Zhao, Haodong Duan, Xiaoyi Dong, Jianze Liang, Bin Wang, Conghui He, Dahua Lin, Jiaqi Wang</p>
+      <p class="pub-summary">A multimodal reward model that reasons over visual inputs and actively uses tools to provide stronger feedback.</p>
+      <p class="pub-links"><a href="https://arxiv.org/abs/2512.05111">Paper</a><a href="https://github.com/InternLM/ARM-Thinker">Code</a><a class="star-badge" href="https://github.com/InternLM/ARM-Thinker/stargazers" aria-label="View ARM-Thinker stargazers"><img src="https://img.shields.io/github/stars/InternLM/ARM-Thinker?style=flat&amp;logo=github&amp;label=stars&amp;color=0f766e" alt="ARM-Thinker GitHub stars"></a></p>
+    </div>
+  </article>
+
+  <article class="publication-item">
+    <div class="pub-year">2025</div>
+    <div class="pub-content">
+      <h3>SPARK: Synergistic Policy And Reward Co-Evolving Framework <span class="pub-role">First Author</span></h3>
+      <p class="pub-authors"><strong>Ziyu Liu</strong>, Yuhang Zang, Shengyuan Ding, Yuhang Cao, Xiaoyi Dong, Haodong Duan, Dahua Lin, Jiaqi Wang</p>
+      <p class="pub-summary">An on-policy framework in which policy and generative reward modeling improve together using recycled rollout supervision.</p>
+      <p class="pub-links"><a href="https://arxiv.org/abs/2509.22624">Paper</a><a href="https://github.com/InternLM/Spark">Code</a><a class="star-badge" href="https://github.com/InternLM/Spark/stargazers" aria-label="View SPARK stargazers"><img src="https://img.shields.io/github/stars/InternLM/Spark?style=flat&amp;logo=github&amp;label=stars&amp;color=0f766e" alt="SPARK GitHub stars"></a></p>
+    </div>
+  </article>
+
+  <article class="publication-item">
+    <div class="pub-year">ICCV 2025</div>
+    <div class="pub-content">
+      <h3>Visual-RFT: Visual Reinforcement Fine-Tuning <span class="pub-role">First Author</span></h3>
+      <p class="pub-authors"><strong>Ziyu Liu</strong>, Zeyi Sun, Yuhang Zang, Xiaoyi Dong, Yuhang Cao, Haodong Duan, Dahua Lin, Jiaqi Wang</p>
+      <p class="pub-summary">The first comprehensive adaptation of R1-style reinforcement fine-tuning to multimodal perception tasks with verifiable rewards.</p>
+      <p class="pub-links"><a href="https://arxiv.org/abs/2503.01785">Paper</a><a href="https://github.com/Liuziyu77/Visual-RFT">Code</a><a class="star-badge" href="https://github.com/Liuziyu77/Visual-RFT/stargazers" aria-label="View Visual-RFT stargazers"><img src="https://img.shields.io/github/stars/Liuziyu77/Visual-RFT?style=flat&amp;logo=github&amp;label=stars&amp;color=0f766e" alt="Visual-RFT GitHub stars"></a></p>
+    </div>
+  </article>
+
+  <article class="publication-item">
+    <div class="pub-year">ACL 2025</div>
+    <div class="pub-content">
+      <h3>InternLM-XComposer2.5-Reward: A Simple Yet Effective Multi-Modal Reward Model</h3>
+      <p class="pub-authors">Yuhang Zang, Xiaoyi Dong, Pan Zhang, Yuhang Cao, <strong>Ziyu Liu</strong>, Shengyuan Ding, Shenxi Wu, Yubo Ma, Haodong Duan, Wenwei Zhang, Kai Chen, Dahua Lin, Jiaqi Wang</p>
+      <p class="pub-summary">A general multimodal reward model for RL supervision, test-time response selection, and training-data filtering.</p>
+      <p class="pub-links"><a href="https://aclanthology.org/2025.findings-acl.340/">Paper</a><a href="https://github.com/InternLM/InternLM-XComposer">Code</a><a class="star-badge" href="https://github.com/InternLM/InternLM-XComposer/stargazers" aria-label="View InternLM-XComposer stargazers"><img src="https://img.shields.io/github/stars/InternLM/InternLM-XComposer?style=flat&amp;logo=github&amp;label=stars&amp;color=0f766e" alt="InternLM-XComposer GitHub stars"></a></p>
+    </div>
+  </article>
+
+  <article class="publication-item">
+    <div class="pub-year">ICLR 2025</div>
+    <div class="pub-content">
+      <h3>MIA-DPO: Multi-Image Augmented Direct Preference Optimization for Large Vision-Language Models <span class="pub-role">First Author</span></h3>
+      <p class="pub-authors"><strong>Ziyu Liu</strong>, Yuhang Zang, Xiaoyi Dong, Pan Zhang, Yuhang Cao, Haodong Duan, Conghui He, Yuanjun Xiong, Dahua Lin, Jiaqi Wang</p>
+      <p class="pub-summary">A visual preference alignment method that extends DPO to diverse multi-image inputs without costly new annotations.</p>
+      <p class="pub-links"><a href="https://arxiv.org/abs/2410.17637">Paper</a><a href="https://github.com/Liuziyu77/MIA-DPO">Code</a><a class="star-badge" href="https://github.com/Liuziyu77/MIA-DPO/stargazers" aria-label="View MIA-DPO stargazers"><img src="https://img.shields.io/github/stars/Liuziyu77/MIA-DPO?style=flat&amp;logo=github&amp;label=stars&amp;color=0f766e" alt="MIA-DPO GitHub stars"></a><a href="/MIA-DPO/">Project</a></p>
+    </div>
+  </article>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge"></div><img src='images/MMlong.png' alt="RAR" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+<h2 id="other-publications">Other Publications</h2>
 
-[MMLONGBENCH-DOC: Benchmarking Long-context Document Understanding with Visualizations](https://arxiv.org/abs/2407.01523) ***[Accepted by NeurIPS2024!(Spotlight)]***
+<div class="publication-list">
+  <article class="publication-item">
+    <div class="pub-year">TIP 2025</div>
+    <div class="pub-content">
+      <h3>RAR: Retrieving And Ranking Augmented MLLMs for Visual Recognition <span class="pub-role">First Author</span></h3>
+      <p class="pub-authors"><strong>Ziyu Liu</strong>, Zeyi Sun, Yuhang Zang, Wei Li, Pan Zhang, Xiaoyi Dong, Yuanjun Xiong, Dahua Lin, Jiaqi Wang</p>
+      <p class="pub-summary">Retrieval and ranking augment multimodal language models for fine-grained, few-shot, and zero-shot visual recognition.</p>
+      <p class="pub-links"><a href="https://arxiv.org/abs/2403.13805">Paper</a><a href="https://github.com/Liuziyu77/RAR">Code</a><a class="star-badge" href="https://github.com/Liuziyu77/RAR/stargazers" aria-label="View RAR stargazers"><img src="https://img.shields.io/github/stars/Liuziyu77/RAR?style=flat&amp;logo=github&amp;label=stars&amp;color=0f766e" alt="RAR GitHub stars"></a><a href="/RAR/">Project</a></p>
+    </div>
+  </article>
 
-Yubo Ma, Yuhang Zang, Liangyu Chen, Meiqi Chen, Yizhu Jiao, Xinze Li, Xinyuan Lu, ***Ziyu Liu***, Yan Ma, Xiaoyi Dong, Pan Zhang, Liangming Pan, Yu-Gang Jiang, Jiaqi Wang, Yixin Cao, Aixin Sun
+  <article class="publication-item">
+    <div class="pub-year">NeurIPS 2024</div>
+    <div class="pub-content">
+      <h3>MMDU: A Multi-Turn Multi-Image Dialog Understanding Benchmark and Instruction-Tuning Dataset for LVLMs <span class="pub-role">First Author</span></h3>
+      <p class="pub-authors"><strong>Ziyu Liu</strong>, Tao Chu, Yuhang Zang, Xilin Wei, Xiaoyi Dong, Pan Zhang, Zijian Liang, Yuanjun Xiong, Yu Qiao, Dahua Lin, Jiaqi Wang</p>
+      <p class="pub-summary">A benchmark and 45K instruction-tuning dataset for long-context, multi-turn, multi-image conversations.</p>
+      <p class="pub-links"><a href="https://arxiv.org/abs/2406.11833">Paper</a><a href="https://github.com/Liuziyu77/MMDU">Code</a><a class="star-badge" href="https://github.com/Liuziyu77/MMDU/stargazers" aria-label="View MMDU stargazers"><img src="https://img.shields.io/github/stars/Liuziyu77/MMDU?style=flat&amp;logo=github&amp;label=stars&amp;color=0f766e" alt="MMDU GitHub stars"></a><a href="/MMDU/">Project</a></p>
+    </div>
+  </article>
 
-[**Github** ![](https://img.shields.io/github/stars/mayubo2333/MMLongBench-Doc)](https://github.com/mayubo2333/MMLongBench-Doc)
+  <article class="publication-item">
+    <div class="pub-year">NeurIPS 2024 Spotlight</div>
+    <div class="pub-content">
+      <h3>MMLongBench-Doc: Benchmarking Long-Context Document Understanding with Visualizations</h3>
+      <p class="pub-authors">Yubo Ma, Yuhang Zang, Liangyu Chen, Meiqi Chen, Yizhu Jiao, Xinze Li, Xinyuan Lu, <strong>Ziyu Liu</strong>, Yan Ma, Xiaoyi Dong, Pan Zhang, Liangming Pan, Yu-Gang Jiang, Jiaqi Wang, Yixin Cao, Aixin Sun</p>
+      <p class="pub-summary">A benchmark for understanding long documents containing text, tables, charts, images, and page layouts.</p>
+      <p class="pub-links"><a href="https://arxiv.org/abs/2407.01523">Paper</a><a href="https://github.com/mayubo2333/MMLongBench-Doc">Code</a><a class="star-badge" href="https://github.com/mayubo2333/MMLongBench-Doc/stargazers" aria-label="View MMLongBench-Doc stargazers"><img src="https://img.shields.io/github/stars/mayubo2333/MMLongBench-Doc?style=flat&amp;logo=github&amp;label=stars&amp;color=0f766e" alt="MMLongBench-Doc GitHub stars"></a></p>
+    </div>
+  </article>
 </div>
+
+# Open Source
+
+<div class="project-preview">
+  <a class="project-preview__media" href="/projects/">
+    <img src="/images/claudescope_assets/img1.jpg" alt="ClaudeScope session timeline interface">
+  </a>
+  <div class="project-preview__content" markdown="1">
+
+## Project Collection
+
+Explore my independent developer tools and Agent Skills, including **ClaudeScope**, **gene.skill**, **AnythingAtlas**, and **SODA**. Publication code remains organized with the corresponding papers above.
+
+[Browse all open-source projects](/projects/)
+
+  </div>
 </div>
 
+# Honors and Awards
 
-# 🎖 Honors and Awards
-- *2024.06*, Excellent Bachelor's Thesis，Outstanding Undergraduate Graduate.
-- *2023.07*, Meritorious Award, Mathematical Contest in Modeling and Interdisciplinary Contest in Modeling (MCM/ICM), COMAP.
-- *2022.05*, National Second Prize, China Undergraduate Mathematical Contest in Modeling(CUMCM), China Society for Industrial and Applied Mathematics(CSIAM).
-- *2022.05*, Finalist Award, Mathematical Contest in Modeling and Interdisciplinary Contest in Modeling (MCM/ICM), COMAP.
+- *2025*, Zhang Liangqi Scholarship, Shanghai Jiao Tong University.
+- *2024.06*, Excellent Bachelor's Thesis and Outstanding Undergraduate Graduate.
+- *2023.07*, Meritorious Award, Mathematical Contest in Modeling and Interdisciplinary Contest in Modeling (MCM/ICM), COMAP. [View certificate (PDF)](/images/美赛M奖.pdf)
+- *2022.05*, National Second Prize, China Undergraduate Mathematical Contest in Modeling (CUMCM), CSIAM. [View certificate (PDF)](/images/数模国赛.pdf)
+- *2022.05*, Finalist Award, Mathematical Contest in Modeling and Interdisciplinary Contest in Modeling (MCM/ICM), COMAP. [View certificate (PDF)](/images/美赛F.pdf)
 
-# 📖 Educations
-- *2024.09 - until now*, PHD, Shanghai Jiao Tong University.
+# Research Experience
 
-# 📌 Activities
-- Reviewer of ICLR, NeurIPS (2025 Top Reviewer), CVPR, ICML, ECCV, TMM. 
-- Workshop organizing community of <a href='https://vplow.github.io/vplow_4th.html'>VPLOW@CVPR2024</a>
+- *2023.09 &ndash; present*, Research Intern, Shanghai AI Laboratory.
+
+# Education
+
+- *2024.09 &ndash; present*, Ph.D. student, Shanghai Jiao Tong University.
+
+# Academic Service
+
+- Reviewer for ICLR, NeurIPS (2025 Top Reviewer), CVPR, ICML, ECCV, and IEEE TMM.
+- Organizing committee member of [VPLOW@CVPR 2024](https://vplow.github.io/vplow_4th.html).
