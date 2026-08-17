@@ -211,31 +211,39 @@ My current research focuses on **recursive self-improvement (RSI)**, **agent har
 
 # 🛠️ Open Source
 
-<p class="section-intro">Independent developer tools and Agent Skills. Publication code remains organized with the corresponding papers above.</p>
+<p class="section-intro">Selected developer tools and Agent Skills. Research code is linked with each publication above.</p>
 
-<div class="project-list">
-  <article class="project-item">
-    <p class="project-item__meta">Developer Tool · 2026</p>
-    <h3><a href="/ClaudeScope/">ClaudeScope</a> <span class="project-role">Project Lead</span> <span class="pub-links pub-links--inline"><a href="/ClaudeScope/">Project</a><a class="star-badge" href="https://github.com/Liuziyu77/ClaudeScope" aria-label="Open ClaudeScope on GitHub"><img src="https://img.shields.io/github/stars/Liuziyu77/ClaudeScope?style=social&amp;logo=github&amp;label=Stars" alt="ClaudeScope GitHub stars"></a></span></h3>
-    <p class="project-item__description">Parse and visualize Claude Code session trajectories, token usage, tool calls, timing, and failures.</p>
+<div class="publication-list project-list">
+  <article class="publication-item project-item">
+    <div class="pub-year">Developer Tool · 2026</div>
+    <div class="pub-content">
+      <h3>ClaudeScope <span class="project-role">Project Lead</span> <span class="pub-links pub-links--inline"><a href="/ClaudeScope/">Project</a><a class="star-badge" href="https://github.com/Liuziyu77/ClaudeScope" aria-label="Open ClaudeScope on GitHub"><img src="https://img.shields.io/github/stars/Liuziyu77/ClaudeScope?style=social&amp;logo=github&amp;label=Stars" alt="ClaudeScope GitHub stars"></a></span></h3>
+      <p class="pub-summary">Parse and visualize Claude Code session trajectories, token usage, tool calls, timing, and failures.</p>
+    </div>
   </article>
 
-  <article class="project-item">
-    <p class="project-item__meta">Agent Skill · 2026</p>
-    <h3><a href="/gene-skill/">gene.skill</a> <span class="project-role">Project Lead</span> <span class="pub-links pub-links--inline"><a href="/gene-skill/">Project</a><a class="star-badge" href="https://github.com/Liuziyu77/gene-skill" aria-label="Open gene.skill on GitHub"><img src="https://img.shields.io/github/stars/Liuziyu77/gene-skill?style=social&amp;logo=github&amp;label=Stars" alt="gene.skill GitHub stars"></a></span></h3>
-    <p class="project-item__description">Extract, recombine, and mutate capability genes from existing Agent Skills to create new composite skills.</p>
+  <article class="publication-item project-item">
+    <div class="pub-year">Agent Skill · 2026</div>
+    <div class="pub-content">
+      <h3>gene.skill <span class="project-role">Project Lead</span> <span class="pub-links pub-links--inline"><a href="/gene-skill/">Project</a><a class="star-badge" href="https://github.com/Liuziyu77/gene-skill" aria-label="Open gene.skill on GitHub"><img src="https://img.shields.io/github/stars/Liuziyu77/gene-skill?style=social&amp;logo=github&amp;label=Stars" alt="gene.skill GitHub stars"></a></span></h3>
+      <p class="pub-summary">Extract, recombine, and mutate capability genes from existing Agent Skills to create new composite skills.</p>
+    </div>
   </article>
 
-  <article class="project-item">
-    <p class="project-item__meta">Agent Skill · 2026</p>
-    <h3><a href="https://github.com/Liuziyu77/AnythingAtlas">AnythingAtlas</a> <span class="project-role">Project Lead</span> <span class="pub-links pub-links--inline"><a class="star-badge" href="https://github.com/Liuziyu77/AnythingAtlas" aria-label="Open AnythingAtlas on GitHub"><img src="https://img.shields.io/github/stars/Liuziyu77/AnythingAtlas?style=social&amp;logo=github&amp;label=Stars" alt="AnythingAtlas GitHub stars"></a></span></h3>
-    <p class="project-item__description">Turn scattered resources into a curated map and personalized learning path for any unfamiliar topic.</p>
+  <article class="publication-item project-item">
+    <div class="pub-year">Agent Skill · 2026</div>
+    <div class="pub-content">
+      <h3>AnythingAtlas <span class="project-role">Project Lead</span> <span class="pub-links pub-links--inline"><a class="star-badge" href="https://github.com/Liuziyu77/AnythingAtlas" aria-label="Open AnythingAtlas on GitHub"><img src="https://img.shields.io/github/stars/Liuziyu77/AnythingAtlas?style=social&amp;logo=github&amp;label=Stars" alt="AnythingAtlas GitHub stars"></a></span></h3>
+      <p class="pub-summary">Turn scattered resources into a curated map and personalized learning path for any unfamiliar topic.</p>
+    </div>
   </article>
 
-  <article class="project-item">
-    <p class="project-item__meta">RAG System · 2024</p>
-    <h3><a href="https://github.com/Liuziyu77/Soda">SODA</a> <span class="project-role">Project Lead</span> <span class="pub-links pub-links--inline"><a class="star-badge" href="https://github.com/Liuziyu77/Soda" aria-label="Open SODA on GitHub"><img src="https://img.shields.io/github/stars/Liuziyu77/Soda?style=social&amp;logo=github&amp;label=Stars" alt="SODA GitHub stars"></a></span></h3>
-    <p class="project-item__description">Search, organize, and discover information across the web and private local knowledge bases.</p>
+  <article class="publication-item project-item">
+    <div class="pub-year">RAG System · 2024</div>
+    <div class="pub-content">
+      <h3>SODA <span class="project-role">Project Lead</span> <span class="pub-links pub-links--inline"><a class="star-badge" href="https://github.com/Liuziyu77/Soda" aria-label="Open SODA on GitHub"><img src="https://img.shields.io/github/stars/Liuziyu77/Soda?style=social&amp;logo=github&amp;label=Stars" alt="SODA GitHub stars"></a></span></h3>
+      <p class="pub-summary">Search, organize, and discover information across the web and private local knowledge bases.</p>
+    </div>
   </article>
 </div>
 

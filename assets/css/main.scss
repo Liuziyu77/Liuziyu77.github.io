@@ -282,40 +282,10 @@ h2:before,
   white-space: nowrap;
 }
 
-.project-list {
-  margin-top: 0.9rem;
-  border-top: 1px solid #d8dee2;
-}
-
-.project-item {
-  min-width: 0;
-  padding: 1rem 0;
-  border-bottom: 1px solid #e8ecee;
-
-  h3 {
-    margin: 0.12rem 0 0.3rem;
-    color: #1e2a33;
-    font-size: 1rem;
-    line-height: 1.4;
-
-    > a {
-      text-decoration: none;
-    }
-  }
-
-  &__meta {
-    margin: 0;
-    color: $accent-rust;
-    font-size: 0.74rem !important;
-    font-weight: 800;
-  }
-
-  &__description {
-    margin: 0;
-    color: $muted-ink;
-    font-size: 0.88rem !important;
-    line-height: 1.5;
-  }
+.section-intro {
+  margin-bottom: 0.75rem;
+  color: $muted-ink;
+  font-size: 0.9rem !important;
 }
 
 @media (max-width: 700px) {
