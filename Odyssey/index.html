@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#071922" />
+    <meta name="description" content="在真实地中海地形图上，重走奥德修斯历时十年的归乡航程。" />
+    <title>奥德赛：归乡之路</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="styles.css?v=7" />
+  </head>
+  <body>
+    <main class="voyage" id="voyage">
+      <div id="mediterranean-map" aria-label="奥德修斯地中海归乡路线地图"></div>
+      <div class="map-tone" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+
+      <header class="topbar">
+        <a href="#" class="brand" id="brand-home" aria-label="返回旅程开场">
+          <span class="brand-omega">Ω</span>
+          <span class="brand-copy"><b>奥德赛</b><small>THE ODYSSEY</small></span>
+        </a>
+
+        <div class="voyage-status" aria-live="polite">
+          <span id="status-stage">一场持续十年的返乡航行</span>
+          <i></i>
+          <strong><span id="status-current">00</span> / 14</strong>
+        </div>
+
+        <div class="top-actions">
+          <button class="text-button" id="overview-button" type="button" title="显示完整地中海航线">
+            <span class="overview-icon" aria-hidden="true">⌖</span> 路线总览
+          </button>
+          <button class="icon-button sound-button" id="sound-button" type="button" aria-pressed="false" aria-label="开启海浪环境音">
+            <span aria-hidden="true"><i></i><i></i><i></i></span>
+          </button>
+        </div>
+      </header>
+
+      <section class="intro-panel" id="intro-panel" aria-labelledby="intro-title">
+        <p class="intro-kicker"><span></span> HOMER'S ODYSSEY <span></span></p>
+        <h1 id="intro-title">奥德赛<small>归乡之路</small></h1>
+        <p class="intro-subtitle">一场持续十年的返乡航行</p>
+        <p class="intro-description">
+          从特洛伊到伊萨卡，在真实的地中海地形上，<br />循着神话留下的十四处航迹重走归途。
+        </p>
+        <button class="begin-button" id="begin-button" type="button">
+          <span>启航</span><small>BEGIN THE VOYAGE</small><b aria-hidden="true">→</b>
+        </button>
+        <p class="map-note">路线参考 Peter T. Struck 的可能路线；神话地理并无定论</p>
+      </section>
+
+      <article class="event-panel" id="event-panel" aria-live="polite" aria-hidden="true">
+        <div class="event-panel-inner">
+          <div class="event-heading">
+            <div class="event-order"><span id="event-number">01</span><i></i><small>14</small></div>
+            <span class="event-time" id="event-time">归途启程</span>
+          </div>
+          <p class="event-stage" id="event-stage">序章 · 战火之后</p>
+          <h2 id="event-name">特洛伊</h2>
+          <p class="event-greek" id="event-greek">ΤΡΟΙΑ</p>
+          <div class="event-location" aria-label="事件地点定位依据">
+            <span id="event-location">希萨尔勒克 · 土耳其</span>
+            <small class="confidence-high" id="event-location-basis">考古遗址</small>
+          </div>
+          <figure class="event-visual" id="event-visual">
+            <div class="visual-loading" aria-hidden="true"><span></span><span></span><span></span></div>
+          </figure>
+          <p class="event-summary" id="event-summary"></p>
+          <div class="event-cost">
+            <strong>选择与代价</strong>
+            <p id="event-choice"></p>
+          </div>
+          <blockquote id="event-quote"></blockquote>
+        </div>
+      </article>
+
+      <aside class="map-legend" aria-label="地图图例">
+        <span><i class="legend-dot visited"></i>已经历</span>
+        <span><i class="legend-dot current"></i>当前</span>
+        <span><i class="legend-dot ahead"></i>尚未抵达</span>
+        <span><i class="legend-waypoint"></i>过境点</span>
+        <a href="https://www.worldhistory.org/image/15906/map-of-odysseus-10-year-journey-home/" target="_blank" rel="noopener noreferrer">路线参考 ↗</a>
+      </aside>
+
+      <section class="voyage-controls" aria-label="旅程控制器">
+        <button class="step-button previous" id="previous-button" type="button" disabled>
+          <span aria-hidden="true">←</span><small>上一步</small>
+        </button>
+
+        <div class="timeline-wrap">
+          <div class="timeline-heading">
+            <span id="timeline-title">选择启航，开始旅程</span>
+            <span id="timeline-distance">TROY → ITHACA</span>
+          </div>
+          <div class="timeline" id="timeline" role="list" aria-label="十四个旅程事件"></div>
+        </div>
+
+        <button class="autoplay-button" id="autoplay-button" type="button" aria-pressed="false" aria-label="自动播放旅程">
+          <span class="play-symbol" aria-hidden="true"></span>
+        </button>
+
+        <button class="step-button next" id="next-button" type="button">
+          <small>下一步</small><span aria-hidden="true">→</span>
+        </button>
+      </section>
+
+      <section class="ending-panel" id="ending-panel" aria-hidden="true" aria-labelledby="ending-title">
+        <button class="ending-close" id="ending-close" type="button" aria-label="关闭结语">×</button>
+        <span class="ending-omega">Ω</span>
+        <p>ΙΘΑΚΗ · HOMECOMING</p>
+        <h2 id="ending-title">他跨越海洋、神明与时间，<br />最终回到那个离开后便再未停止寻找的地方。</h2>
+        <button id="replay-button" type="button">重新启航 <span>↺</span></button>
+      </section>
+
+      <div class="loading-state" id="loading-state">
+        <span class="loading-ship">△</span>
+        <p>正在展开地中海航图…</p>
+      </div>
+    </main>
+
+    <noscript>此页面需要启用 JavaScript 才能呈现互动航线。</noscript>
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script src="app.js?v=12"></script>
+  </body>
+</html>
