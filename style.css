@@ -161,7 +161,7 @@ section{margin-bottom:var(--space-3)}
   margin-bottom:var(--space-4);
 }
 .news-section .section-heading{margin-top:var(--space-2);border-bottom:0;padding-bottom:0;font-size:26px}
-.news-list{max-height:360px;overflow-y:auto;padding-right:var(--space-2);margin:0;padding-left:0;list-style:none}
+.news-list{max-height:420px;overflow-y:auto;padding-right:var(--space-2);margin:0;padding-left:0;list-style:none}
 .news-list li{
   font-size:15px;line-height:1.6;color:var(--text-secondary);
   padding:8px 0;border-bottom:1px solid color-mix(in srgb,var(--border) 55%,transparent);
