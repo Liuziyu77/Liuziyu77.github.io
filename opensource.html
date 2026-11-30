@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Open Source — Ziyu Liu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@400;500&display=swap">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="main-nav">
+  <div class="nav-container">
+    <div class="nav-brand"><a href="index.html">Ziyu Liu</a></div>
+    <div class="nav-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="publications.html" class="nav-link">Publications</a>
+      <a href="opensource.html" class="nav-link active">Open Source</a>
+      <a href="awards.html" class="nav-link">Awards &amp; Service</a>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <h1 class="page-title">Open Source</h1>
+  <p class="lede">
+    Projects I lead, alongside research code I contributed to as a co-author.
+    I also founded <a href="https://github.com/Valen-Team">Valen-Team</a>, an organisation working on
+    decision models, agentic infrastructure and recursive self-improvement.
+    Star counts read 30 November 2026.
+  </p>
+
+  <!-- ── 1. popular projects ──────────────────────────────── -->
+  <div class="group-label group-label--first">Popular projects<span class="gsub">most used</span></div>
+  <div class="os-grid">
+
+    <a class="repo-lg" href="https://github.com/Liuziyu77/Visual-RFT">
+      <div class="logo logo--lg"><span class="mark-4" style="width:100%;height:100%;display:grid;place-items:center;font-family:var(--font-display);font-size:20px;font-weight:500;background:none">VR</span></div>
+      <div style="min-width:0">
+        <div class="kicker">ICCV 2025 · research code</div>
+        <h3>Visual-RFT</h3>
+        <p>Reinforcement fine-tuning for vision models. Includes the agentic Visual-ARFT branch.</p>
+        <div class="stats"><span><b>2.3k</b> stars</span><span>Python</span></div>
+        <div class="repo-tags">
+          <span class="tag tag--gh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg>Star</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="repo-lg" href="https://github.com/open-compass/VLMEvalKit">
+      <div class="logo logo--lg"><span class="mark-5" style="width:100%;height:100%;display:grid;place-items:center;font-family:var(--font-display);font-size:19px;font-weight:500;background:none">VL</span></div>
+      <div style="min-width:0">
+        <div class="kicker">Toolkit · evaluation</div>
+        <h3>VLMEvalKit</h3>
+        <p>Run dozens of multimodal benchmarks through one interface.</p>
+        <div class="stats"><span><b>4.5k</b> stars</span><span>Python</span></div>
+        <div class="repo-tags">
+          <span class="tag tag--gh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg>Star</span>
+        </div>
+      </div>
+    </a>
+
+  </div>
+
+  <!-- ── 2. Valen Team ────────────────────────────────────── -->
+  <div class="group-label">Valen Team<span class="glinks"><a href="https://github.com/Valen-Team" title="GitHub">GitHub ↗</a><a href="https://huggingface.co/Valen-Team" title="Hugging Face">Hugging Face ↗</a></span></div>
+  <div class="os-grid">
+
+    <a class="repo" href="https://github.com/Valen-Team/Valen">
+      <div class="logo"><img src="images/logos/valen.png" alt="Valen"></div>
+      <div class="repo__body">
+        <h3>Valen-Decision</h3>
+        <p>Open decision models from 0.8B to 27B. You pass in candidate answers; it returns the best one with a probability, or a bounding box.</p>
+        <div class="repo-tags">
+          <span class="tag tag--gh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg>940</span>
+          <span class="tag tag--plain">vLLM · SGLang · ONNX</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="repo" href="https://github.com/Valen-Team/Roller">
+      <div class="logo"><img src="images/logos/roller.png" alt="Roller"></div>
+      <div class="repo__body">
+        <h3>Roller</h3>
+        <p>Turns agent runs into training data. Runs Claude Code, Codex and OpenClaw in throwaway containers, then exports trajectories for fine-tuning.</p>
+        <div class="repo-tags">
+          <span class="tag tag--gh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg>192</span>
+          <span class="tag tag--plain">Python</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="repo" href="https://github.com/Valen-Team/Awesome-RSI">
+      <div class="mark mark-3">A</div>
+      <div class="repo__body">
+        <h3>Awesome-RSI</h3>
+        <p>A reading list on recursive self-improvement: papers, code, benchmarks and models.</p>
+        <div class="repo-tags">
+          <span class="tag tag--gh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg>34</span>
+          <span class="tag tag--plain">Awesome list</span>
+        </div>
+      </div>
+    </a>
+
+    <a class="repo" href="https://github.com/Valen-Team/JevalKit">
+      <div class="logo"><img src="images/logos/jevalkit.svg" alt="JevalKit"></div>
+      <div class="repo__body">
+        <h3>JevalKit</h3>
+        <p>Runs decision benchmarks on text, image and video. One runner, one public leaderboard.</p>
+        <div class="repo-tags">
+          <span class="tag tag--gh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg>12</span>
+          <span class="tag tag--plain">Python</span>
+        </div>
+      </div>
+    </a>
+
+  </div>
+
+  <!-- ── 3. paper code ────────────────────────────────────── -->
+  <div class="group-label">Paper code<span class="gsub">repositories behind the papers</span></div>
+  <div class="os-grid">
+
+    <a class="repo" href="https://github.com/InternLM/WildClawBench">
+      <div class="mark mark-1">W</div>
+      <div class="repo__body">
+        <h3>WildClawBench</h3>
+        <p>Benchmark for long-horizon agents in real OpenClaw environments.</p>
+        <div class="repo-tags"><span class="tag tag--gh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg>536</span><span class="tag tag--plain">Benchmark</span></div>
+      </div>
+    </a>
+
+    <a class="repo" href="https://github.com/SunzeY/SEAgent">
+      <div class="mark mark-2">S</div>
+      <div class="repo__body">
+        <h3>SEAgent</h3>
+        <p>A computer-use agent that teaches itself new software.</p>
+        <div class="repo-tags"><span class="tag tag--gh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg>264</span><span class="tag tag--plain">ICML 2026</span></div>
+      </div>
+    </a>
+
+    <a class="repo" href="https://github.com/InternLM/ARM-Thinker">
+      <div class="mark mark-3">A</div>
+      <div class="repo__body">
+        <h3>ARM-Thinker</h3>
+        <p>A reward model that reasons over images and calls tools.</p>
+        <div class="repo-tags"><span class="tag tag--gh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg>198</span><span class="tag tag--plain">CVPR 2026</span></div>
+      </div>
+    </a>
+
+    <a class="repo" href="https://github.com/mayubo2333/MMLongBench-Doc">
+      <div class="mark mark-4">L</div>
+      <div class="repo__body">
+        <h3>MMLongBench-Doc</h3>
+        <p>Benchmark for long documents with text, tables, charts and layout.</p>
+        <div class="repo-tags"><span class="tag tag--gh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg>160</span><span class="tag tag--plain">NeurIPS 2024</span></div>
+      </div>
+    </a>
+
+    <a class="repo" href="https://github.com/Liuziyu77/MMDU">
+      <div class="mark mark-5">M</div>
+      <div class="repo__body">
+        <h3>MMDU</h3>
+        <p>Multi-turn, multi-image conversation benchmark with 45K tuning examples.</p>
+        <div class="repo-tags"><span class="tag tag--gh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg>112</span><span class="tag tag--plain">NeurIPS 2024</span></div>
+      </div>
+    </a>
+
+    <a class="repo" href="https://github.com/Liuziyu77/RAR">
+      <div class="mark mark-1">R</div>
+      <div class="repo__body">
+        <h3>RAR</h3>
+        <p>Retrieval and ranking for fine-grained visual recognition.</p>
+        <div class="repo-tags"><span class="tag tag--gh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg>93</span><span class="tag tag--plain">IEEE TIP 2025</span></div>
+      </div>
+    </a>
+
+    <a class="repo" href="https://github.com/Liuziyu77/MIA-DPO">
+      <div class="mark mark-2">D</div>
+      <div class="repo__body">
+        <h3>MIA-DPO</h3>
+        <p>Preference optimisation for multi-image inputs, without new annotations.</p>
+        <div class="repo-tags"><span class="tag tag--gh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg>70</span><span class="tag tag--plain">ICLR 2025</span></div>
+      </div>
+    </a>
+
+    <a class="repo" href="https://github.com/InternLM/Visual-ERM">
+      <div class="mark mark-3">E</div>
+      <div class="repo__body">
+        <h3>Visual-ERM</h3>
+        <p>A reward model that judges generated code by rendering it.</p>
+        <div class="repo-tags"><span class="tag tag--gh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg>68</span><span class="tag tag--plain">NeurIPS 2026</span></div>
+      </div>
+    </a>
+
+    <a class="repo" href="https://github.com/OpenIXCLab/CODA">
+      <div class="mark mark-4">C</div>
+      <div class="repo__body">
+        <h3>CODA</h3>
+        <p>Two-brain computer-use agent: one half plans, the other executes.</p>
+        <div class="repo-tags"><span class="tag tag--gh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg>37</span><span class="tag tag--plain">Agent</span></div>
+      </div>
+    </a>
+
+  </div>
+
+  <!-- ── 4. tools ─────────────────────────────────────────── -->
+  <div class="group-label">Open-source tools<span class="gsub">skills I use every day</span></div>
+  <div class="os-grid">
+
+    <a class="repo" href="https://github.com/Liuziyu77/AnythingAtlas">
+      <div class="logo"><img src="images/logos/anythingatlas.png" alt="AnythingAtlas"></div>
+      <div class="repo__body">
+        <h3>AnythingAtlas</h3>
+        <p>Turns any unfamiliar topic into a map and a learning path.</p>
+        <div class="repo-tags"><span class="tag tag--gh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg>200</span><span class="tag tag--plain">Agent skill</span></div>
+      </div>
+    </a>
+
+    <a class="repo" href="https://github.com/Liuziyu77/gene-skill">
+      <div class="logo"><img src="images/logos/geneskill.svg" alt="gene.skill"></div>
+      <div class="repo__body">
+        <h3>gene.skill</h3>
+        <p>Builds new agent skills by recombining pieces of existing ones.</p>
+        <div class="repo-tags"><span class="tag tag--gh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg>56</span><span class="tag tag--plain">Agent skill</span></div>
+      </div>
+    </a>
+
+    <a class="repo" href="https://github.com/Liuziyu77/Soda">
+      <div class="mark mark-2">S</div>
+      <div class="repo__body">
+        <h3>SODA</h3>
+        <p>Search the web and your local files in one place.</p>
+        <div class="repo-tags"><span class="tag tag--gh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg>49</span><span class="tag tag--plain">RAG system</span></div>
+      </div>
+    </a>
+
+    <a class="repo" href="https://github.com/Liuziyu77/ClaudeScope">
+      <div class="logo"><img src="images/logos/claudescope.png" alt="ClaudeScope"></div>
+      <div class="repo__body">
+        <h3>ClaudeScope</h3>
+        <p>Reads Claude Code session logs: tokens, tool calls, timing and failures.</p>
+        <div class="repo-tags"><span class="tag tag--gh"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg>21</span><span class="tag tag--plain">Developer tool</span></div>
+      </div>
+    </a>
+
+  </div>
+
+  <nav class="pager">
+    <a href="publications.html">← Publications</a>
+    <a href="awards.html">Awards &amp; Service →</a>
+  </nav>
+
+  <footer class="foot">
+    <span>Last updated: November 2026</span>
+    <span>Star counts read 30 November 2026</span>
+  </footer>
+</main>
+
+<script src="site.js"></script>
+</body>
+</html>

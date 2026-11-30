@@ -1,72 +1,54 @@
+# Ziyu Liu — personal homepage
 
-<h1 align="center">
-AcadHomepage
-</h1>
+Static site for <https://liuziyu77.github.io>, served by GitHub Pages with no build step
+(`.nojekyll` is present, so Pages serves the files exactly as committed).
 
-<div align="center">
+## Pages
 
-[![](https://img.shields.io/github/stars/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/forks/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/issues/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/license/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io/blob/main/LICENSE)  | [中文文档](./docs/README-zh.md) 
-</div>
+| File | Content |
+| --- | --- |
+| `index.html` | Short bio, portrait, contact links, news |
+| `publications.html` | Selected / first-author / full papers, technical reports |
+| `opensource.html` | Popular projects, Valen Team, paper code, tools |
+| `awards.html` | Education, experience, honours, academic service |
 
-<p align="center">A Modern and Responsive Academic Personal Homepage</p>
+`RAR/`, `MMDU/`, `MIA-DPO/`, `ClaudeScope/`, `gene-skill/` and `Odyssey/` are standalone
+project pages and are not part of the shared layout.
 
-<p align="center">
-    <br>
-    <img src="docs/screenshot.png" width="100%"/>
-    <br>
-</p>
+## Assets
 
-Some examples:
-- [Demo Page](https://rayeren.github.io/acad-homepage.github.io/)
-- [Personal Homepage of the author](https://rayeren.github.io/)
+- `style.css` — the whole design system: colour tokens, typography, components, dark mode
+- `site.js` — theme toggle, publication filters and sorting, BibTeX copy
+- `images/portrait.jpg` — portrait, 440 × 440
+- `images/logos/` — project logos on the Open Source page
 
-## Key Features
-- **Automatically update google scholar citations**: using the google scholar crawler and github action, this REPO can update the author citations and publication citations automatically.
-- **Support Google analytics**: you can trace the traffics of your homepage by easy configuration.
-- **Responsive**: this homepage automatically adjust for different screen sizes and viewports.
-- **Beautiful and Simple Design**: this homepage is beautiful and simple, which is very suitable for academic personal homepage.
-- **SEO**: search Engine Optimization (SEO) helps search engines find the information you publish on your homepage easily, then rank it against similar websites.
+## Editing
 
-## Quick Start
+Content lives directly in the HTML. A publication entry is one `<article class="paper-card">`
+block; the attributes drive the filters and sorting:
 
-1. Fork this REPO and rename to `USERNAME.github.io`, where `USERNAME` is your github USERNAME.
-1. Configure the google scholar citation crawler:
-    1. Find your google scholar ID in the url of your google scholar page (e.g., https://scholar.google.com/citations?user=SCHOLAR_ID), where `SCHOLAR_ID` is your google scholar ID.
-    1. Set GOOGLE_SCHOLAR_ID variable to your google scholar ID in `Settings -> Secrets -> Actions -> New repository secret` of the REPO website with `name=GOOGLE_SCHOLAR_ID` and `value=SCHOLAR_ID`.
-    1. Click the `Action` of the REPO website and enable the workflows by clicking *"I understand my workflows, go ahead and enable them"*. This github action will generate google scholar citation stats data `gs_data.json` in `google-scholar-stats` branch of your REPO. When you update your main branch, this action will be triggered. This action will also be trigger 08:00 UTC everyday.
-1. Generate favicon using [favicon-generator](https://redketchup.io/favicon-generator) and download all generated files to `REPO/images`.
-1. Modify the configuration of your homepage `_config.yml`:
-    1. `title`: the title of your homepage
-    1. `description`: the description of your homepage
-    1. `repository`: USER_NAME/REPO_NAME  
-    1. `google_analytics_id` (optional): google analytics ID
-    1. SEO Related keys (optional): get these keys from search engine consoles (e.g. Google, Bing and Baidu) and paste here.
-    1. `author`: the author information of this homepage, including some other websites, emails, city and univeristy.
-    1. More configuration details are described in the comments.
-1. Add your homepage content in `_pages/about.md`.
-    1. You can use html+markdown syntax just same as jekyll.
-    1. You can use a `<span>` tag with class `show_paper_citations` and attribute `data` to display the citations of your paper. Set the data to the google scholar paper ID. For
-        ```html
-        <span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span>
-        ``` 
-        > Q: How to get the google scholar paper ID?   
-        > A: Enter your google scholar homepage and click the paper name. Then you can see the paper ID from `citation_for_view=XXXX`, where `XXXX` is the required paper ID.
-1. Your page will be published at `https://USERNAME.github.io`.
+```html
+<article class="paper-card" data-first="true" data-selected="true"
+         data-year="2025" data-venue="ICCV" data-cite="687" data-sorder="1">
+```
 
-## Debug Locally
+- `data-first` — I am the first author (shows under **First author**)
+- `data-selected` — included in the curated **Selected** list
+- `data-sorder` — position inside the Selected list
+- `data-year`, `data-venue`, `data-cite` — used by the sort buttons
 
-1. Clone your REPO to local using `git clone`.
-1. Install Jekyll building environment, including `Ruby`, `RubyGems`, `GCC` and `Make` following [the installation guide](https://jekyllrb.com/docs/installation/#requirements).
-1. Run `bash run_server.sh` to start Jekyll livereload server.
-1. Open http://127.0.0.1:4000 in your browser.
-1. If you change the source code of the website, the livereload server will automatically refresh.
-1. When you finish the modification of your homepage, `commit` your changings and `push` to your remote REPO using `git` command.
+News entries are `<li>` rows inside `.news-list`; add `<span class="fa-chip">first author</span>`
+after the text when the paper is first-authored.
 
-# Acknowledges
+## Local preview
 
-- AcadHomepage incorporates Font Awesome, which is distributed under the terms of the SIL OFL 1.1 and MIT License.
-- AcadHomepage is influenced by the github repo [mmistakes/minimal-mistakes](https://github.com/mmistakes/minimal-mistakes), which is distributed under the MIT License.
-- AcadHomepage is influenced by the github repo [academicpages/academicpages.github.io](https://github.com/academicpages/academicpages.github.io), which is distributed under the MIT License.
+```sh
+python3 -m http.server 8000
+```
+
+Then open <http://localhost:8000/>. There is nothing to install or compile.
+
+## Credits
+
+Design follows the layout language of [yuhangzang.github.io](https://yuhangzang.github.io/),
+rebuilt from scratch as static HTML.

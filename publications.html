@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Publications — Ziyu Liu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@400;500&display=swap">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="main-nav">
+  <div class="nav-container">
+    <div class="nav-brand"><a href="index.html">Ziyu Liu</a></div>
+    <div class="nav-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="publications.html" class="nav-link active">Publications</a>
+      <a href="opensource.html" class="nav-link">Open Source</a>
+      <a href="awards.html" class="nav-link">Awards &amp; Service</a>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <h1 class="page-title">Publications</h1>
+  <p class="lede">
+    Citation counts from <a href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ">Google Scholar</a>,
+    repository stars from GitHub, both read on 30 November 2026.
+  </p>
+
+  <div class="list-controls">
+    <div class="scope-switch wide" role="group" aria-label="Which publications to show">
+      <button class="scope-btn active" type="button" data-scope="selected">Selected<span class="count">6</span></button>
+      <button class="scope-btn" type="button" data-scope="first">First author<span class="count">8</span></button>
+      <button class="scope-btn" type="button" data-scope="full">Full<span class="count">17</span></button>
+    </div>
+    <div class="sort-controls">
+      <span class="sort-label">Sort by</span>
+      <button class="sort-btn active" type="button" data-sort="date">Date</button>
+      <button class="sort-btn" type="button" data-sort="venue">Venue</button>
+      <button class="sort-btn" type="button" data-sort="cite">Citations</button>
+    </div>
+  </div>
+
+  <div id="papers">
+
+    <!-- ── 2026 ───────────────────────────────────────────── -->
+    <article class="paper-card" data-sorder="3" data-first="true" data-selected="true" data-year="2026" data-venue="NeurIPS" data-cite="5">
+      <div class="new-badge">New!</div>
+      <h2 class="paper-title"><a href="#">Visual-ERM: Reward Modeling for Visual Equivalence</a></h2>
+      <p class="paper-authors"><span class="me">Ziyu Liu</span>, Shengyuan Ding, Xinyu Fang, Xuanlang Dai, Penghui Yang, Jianze Liang, Jiaqi Wang, Kai Chen, Dahua Lin, Yuhang Zang</p>
+      <p class="paper-venue">Advances in Neural Information Processing Systems (<b>NeurIPS</b>), 2026</p>
+      <p class="paper-abstract">A multimodal generative reward model that evaluates vision-to-code outputs in rendered visual space with fine-grained, interpretable feedback.</p>
+      <div class="paper-badges">
+        <a class="tag tag--arxiv" href="https://arxiv.org/abs/2603.13224"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2603.13224</a>
+        <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>5</span></a>
+        <a class="tag tag--gh" href="https://github.com/InternLM/Visual-ERM"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg><span>68</span></a>
+        <button class="tag tag--plain bib" data-bib="visual-erm">BibTeX</button>
+      </div>
+    </article>
+
+    <article class="paper-card" data-sorder="4" data-first="false" data-selected="true" data-year="2026" data-venue="arXiv" data-cite="63">
+      <div class="new-badge">New!</div>
+      <h2 class="paper-title"><a href="#">WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation</a></h2>
+      <p class="paper-authors">Shuangrui Ding, Xuanlang Dai, Long Xing, Shengyuan Ding, <span class="me">Ziyu Liu</span>, Jingyi Yang, Penghui Yang, Zhixiong Zhang, Xilin Wei, Xinyu Fang, et al.</p>
+      <p class="paper-venue">arXiv preprint (<b>arXiv</b>), 2026</p>
+      <p class="paper-abstract">An in-the-wild benchmark for long-horizon agents operating in realistic OpenClaw environments.</p>
+      <div class="paper-badges">
+        <a class="tag tag--arxiv" href="https://arxiv.org/abs/2605.10912"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2605.10912</a>
+        <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>63</span></a>
+        <a class="tag tag--gh" href="https://github.com/InternLM/WildClawBench"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg><span>536</span></a>
+        <button class="tag tag--plain bib" data-bib="wildclaw">BibTeX</button>
+      </div>
+    </article>
+
+    <article class="paper-card" data-sorder="6" data-first="false" data-selected="true" data-year="2026" data-venue="ICML" data-cite="86">
+      <div class="new-badge">New!</div>
+      <h2 class="paper-title"><a href="#">SEAgent: Self-Evolving Computer Use Agent with Autonomous Learning from Experience</a></h2>
+      <p class="paper-authors">Zeyi Sun, <span class="me">Ziyu Liu</span>, Yuhang Zang, Yuhang Cao, Xiaoyi Dong, Tong Wu, Dahua Lin, Jiaqi Wang</p>
+      <p class="paper-venue">International Conference on Machine Learning (<b>ICML</b>), 2026</p>
+      <p class="paper-abstract">A computer-use agent that autonomously learns novel software through curriculum generation, accumulated experience, and reinforcement learning.</p>
+      <div class="paper-badges">
+        <a class="tag tag--arxiv" href="https://arxiv.org/abs/2508.04700"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2508.04700</a>
+        <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>86</span></a>
+        <a class="tag tag--gh" href="https://github.com/SunzeY/SEAgent"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg><span>264</span></a>
+        <button class="tag tag--plain bib" data-bib="seagent">BibTeX</button>
+      </div>
+    </article>
+
+    <article class="paper-card" data-first="false" data-selected="false" data-year="2026" data-venue="CVPR" data-cite="13">
+      <h2 class="paper-title"><a href="#">ARM-Thinker: Reinforcing Multimodal Generative Reward Models with Agentic Tool Use and Visual Reasoning</a></h2>
+      <p class="paper-authors">Shengyuan Ding, Xinyu Fang, <span class="me">Ziyu Liu</span>, Yuhang Zang, Yuhang Cao, Xiangyu Zhao, Haodong Duan, Xiaoyi Dong, Jianze Liang, Bin Wang, Conghui He, Dahua Lin, Jiaqi Wang</p>
+      <p class="paper-venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (<b>CVPR</b>), 2026</p>
+      <p class="paper-abstract">A multimodal reward model that reasons over visual inputs and actively uses tools to provide stronger feedback.</p>
+      <div class="paper-badges">
+        <a class="tag tag--arxiv" href="https://arxiv.org/abs/2512.05111"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2512.05111</a>
+        <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>13</span></a>
+        <a class="tag tag--gh" href="https://github.com/InternLM/ARM-Thinker"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg><span>198</span></a>
+        <button class="tag tag--plain bib" data-bib="arm-thinker">BibTeX</button>
+      </div>
+    </article>
+
+    <article class="paper-card" data-first="true" data-selected="false" data-year="2026" data-venue="TPAMI" data-cite="0">
+      <div class="new-badge">New!</div>
+      <h2 class="paper-title"><a href="https://arxiv.org/abs/2611.30193">Visual-RFT++: Extending Visual Reinforcement Fine-Tuning to Multimodal Tasks</a></h2>
+      <p class="paper-authors"><span class="me">Ziyu Liu</span>, Zeyi Sun, Yuhang Zang, Xiaoyi Dong, Yuhang Cao, Haodong Duan, Dahua Lin, Jiaqi Wang</p>
+      <p class="paper-venue">IEEE Transactions on Pattern Analysis and Machine Intelligence (<b>TPAMI</b>), 2026</p>
+      <div class="paper-badges">
+        <a class="tag tag--arxiv" href="https://arxiv.org/abs/2611.30193"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2611.30193</a>
+        <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>0</span></a>
+        <a class="tag tag--gh" href="https://github.com/Liuziyu77/Visual-RFT"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg><span>2.3k</span></a>
+        <button class="tag tag--plain bib" data-bib="visualrftpp">BibTeX</button>
+      </div>
+    </article>
+
+    <article class="paper-card" data-first="false" data-selected="false" data-year="2026" data-venue="arXiv" data-cite="0">
+      <h2 class="paper-title"><a href="#">Co-Design Bench: Multimodal Collaborative Coding Evaluation for Agentic Models</a></h2>
+      <p class="paper-venue">arXiv preprint (<b>arXiv</b>), 2026</p>
+      <div class="paper-badges">
+        <a class="tag tag--arxiv" href="https://arxiv.org/abs/2610.35138"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2610.35138</a>
+        <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>0</span></a>
+        <button class="tag tag--plain bib" data-bib="codesign">BibTeX</button>
+      </div>
+    </article>
+
+    <article class="paper-card" data-first="false" data-selected="false" data-year="2026" data-venue="arXiv" data-cite="0">
+      <h2 class="paper-title"><a href="#">InstantFusion: A Shared Latent Interface for Heterogeneous Image Generation</a></h2>
+      <p class="paper-venue">arXiv preprint (<b>arXiv</b>), 2026</p>
+      <div class="paper-badges">
+        <a class="tag tag--arxiv" href="https://arxiv.org/abs/2610.13944"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2610.13944</a>
+        <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>0</span></a>
+        <button class="tag tag--plain bib" data-bib="instantfusion">BibTeX</button>
+      </div>
+    </article>
+
+    <article class="paper-card" data-first="false" data-selected="false" data-year="2026" data-venue="arXiv" data-cite="0">
+      <h2 class="paper-title"><a href="#">ResOPD: Tail Residualization for Sparse On-Policy Distillation</a></h2>
+      <p class="paper-venue">arXiv preprint (<b>arXiv</b>), 2026</p>
+      <div class="paper-badges">
+        <a class="tag tag--arxiv" href="https://arxiv.org/abs/2610.04882"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2610.04882</a>
+        <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>0</span></a>
+        <button class="tag tag--plain bib" data-bib="resopd">BibTeX</button>
+      </div>
+    </article>
+
+    <!-- ── 2025 ───────────────────────────────────────────── -->
+    <article class="paper-card" data-sorder="5" data-first="true" data-selected="true" data-year="2025" data-venue="arXiv" data-cite="11">
+      <h2 class="paper-title"><a href="#">SPARK: Synergistic Policy And Reward Co-Evolving Framework</a></h2>
+      <p class="paper-authors"><span class="me">Ziyu Liu</span>, Yuhang Zang, Shengyuan Ding, Yuhang Cao, Xiaoyi Dong, Haodong Duan, Dahua Lin, Jiaqi Wang</p>
+      <p class="paper-venue">arXiv preprint (<b>arXiv</b>), 2025</p>
+      <p class="paper-abstract">An on-policy framework in which policy and generative reward modeling improve together using recycled rollout supervision.</p>
+      <div class="paper-badges">
+        <a class="tag tag--arxiv" href="https://arxiv.org/abs/2509.22624"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2509.22624</a>
+        <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>11</span></a>
+        <a class="tag tag--gh" href="https://github.com/InternLM/Spark"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg><span>25</span></a>
+        <button class="tag tag--plain bib" data-bib="spark">BibTeX</button>
+      </div>
+    </article>
+
+    <article class="paper-card" data-sorder="1" data-first="true" data-selected="true" data-year="2025" data-venue="ICCV" data-cite="687">
+      <h2 class="paper-title"><a href="#">Visual-RFT: Visual Reinforcement Fine-Tuning</a></h2>
+      <p class="paper-authors"><span class="me">Ziyu Liu</span>, Zeyi Sun, Yuhang Zang, Xiaoyi Dong, Yuhang Cao, Haodong Duan, Dahua Lin, Jiaqi Wang</p>
+      <p class="paper-venue">IEEE/CVF International Conference on Computer Vision (<b>ICCV</b>), 2025</p>
+      <p class="paper-abstract">The first comprehensive adaptation of R1-style reinforcement fine-tuning to multimodal perception tasks with verifiable rewards.</p>
+      <div class="paper-badges">
+        <a class="tag tag--arxiv" href="https://arxiv.org/abs/2503.01785"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2503.01785</a>
+        <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>687</span></a>
+        <a class="tag tag--gh" href="https://github.com/Liuziyu77/Visual-RFT"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg><span>2.3k</span></a>
+        <a class="tag tag--hf" href="https://huggingface.co/datasets/laolao77/ViRFT_Dataset"><span class="hf-emoji">🤗</span>Dataset</a>
+        <button class="tag tag--plain bib" data-bib="visual-rft">BibTeX</button>
+      </div>
+    </article>
+
+    <article class="paper-card" data-sorder="2" data-first="true" data-selected="true" data-year="2025" data-venue="arXiv" data-cite="64">
+      <h2 class="paper-title"><a href="#">Visual-ARFT: Visual Agentic Reinforcement Fine-Tuning</a></h2>
+      <p class="paper-authors"><span class="me">Ziyu Liu</span>, Yuhang Zang, Yushan Zou, Zijian Liang, Xiaoyi Dong, Yuhang Cao, Haodong Duan, Dahua Lin, Jiaqi Wang</p>
+      <p class="paper-venue">arXiv preprint (<b>arXiv</b>), 2025</p>
+      <p class="paper-abstract">Reinforcement fine-tuning that equips open-source LVLMs with web search and visual coding capabilities.</p>
+      <div class="paper-badges">
+        <a class="tag tag--arxiv" href="https://arxiv.org/abs/2505.14246"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2505.14246</a>
+        <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>64</span></a>
+        <a class="tag tag--gh" href="https://github.com/Liuziyu77/Visual-RFT/tree/main/Visual-ARFT"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg><span>2.3k</span></a>
+        <button class="tag tag--plain bib" data-bib="visual-arft">BibTeX</button>
+      </div>
+    </article>
+
+    <article class="paper-card" data-first="true" data-selected="false" data-year="2025" data-venue="ICLR" data-cite="51">
+      <h2 class="paper-title"><a href="#">MIA-DPO: Multi-Image Augmented Direct Preference Optimization for Large Vision-Language Models</a></h2>
+      <p class="paper-authors"><span class="me">Ziyu Liu</span>, Yuhang Zang, Xiaoyi Dong, Pan Zhang, Yuhang Cao, Haodong Duan, Conghui He, Yuanjun Xiong, Dahua Lin, Jiaqi Wang</p>
+      <p class="paper-venue">International Conference on Learning Representations (<b>ICLR</b>), 2025</p>
+      <p class="paper-abstract">A visual preference alignment method that extends DPO to diverse multi-image inputs without costly new annotations.</p>
+      <div class="paper-badges">
+        <a class="tag tag--arxiv" href="https://arxiv.org/abs/2410.17637"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2410.17637</a>
+        <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>51</span></a>
+        <a class="tag tag--gh" href="https://github.com/Liuziyu77/MIA-DPO"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg><span>70</span></a>
+        <a class="tag tag--plain" href="#">Project</a>
+        <button class="tag tag--plain bib" data-bib="mia-dpo">BibTeX</button>
+      </div>
+    </article>
+
+    <article class="paper-card" data-first="true" data-selected="false" data-year="2025" data-venue="TIP" data-cite="36">
+      <h2 class="paper-title"><a href="#">RAR: Retrieving And Ranking Augmented MLLMs for Visual Recognition</a></h2>
+      <p class="paper-authors"><span class="me">Ziyu Liu</span>, Zeyi Sun, Yuhang Zang, Wei Li, Pan Zhang, Xiaoyi Dong, Yuanjun Xiong, Dahua Lin, Jiaqi Wang</p>
+      <p class="paper-venue">IEEE Transactions on Image Processing (<b>TIP</b>), 2025</p>
+      <p class="paper-abstract">Retrieval and ranking augment multimodal language models for fine-grained, few-shot, and zero-shot visual recognition.</p>
+      <div class="paper-badges">
+        <a class="tag tag--arxiv" href="https://arxiv.org/abs/2403.13805"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2403.13805</a>
+        <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>36</span></a>
+        <a class="tag tag--gh" href="https://github.com/Liuziyu77/RAR"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg><span>93</span></a>
+        <a class="tag tag--plain" href="#">Project</a>
+        <button class="tag tag--plain bib" data-bib="rar">BibTeX</button>
+      </div>
+    </article>
+
+    <article class="paper-card" data-first="false" data-selected="false" data-year="2025" data-venue="ACL" data-cite="85">
+      <h2 class="paper-title"><a href="#">InternLM-XComposer2.5-Reward: A Simple Yet Effective Multi-Modal Reward Model</a></h2>
+      <p class="paper-authors">Yuhang Zang, Xiaoyi Dong, Pan Zhang, Yuhang Cao, <span class="me">Ziyu Liu</span>, Shengyuan Ding, Shenxi Wu, Yubo Ma, Haodong Duan, Wenwei Zhang, Kai Chen, Dahua Lin, Jiaqi Wang</p>
+      <p class="paper-venue">Findings of the Association for Computational Linguistics (<b>ACL</b>), 2025</p>
+      <p class="paper-abstract">A general multimodal reward model for RL supervision, test-time response selection, and training-data filtering.</p>
+      <div class="paper-badges">
+        <a class="tag tag--arxiv" href="https://arxiv.org/abs/2501.12368"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2501.12368</a>
+        <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>85</span></a>
+        <button class="tag tag--plain bib" data-bib="xcomposer">BibTeX</button>
+      </div>
+    </article>
+
+    <article class="paper-card" data-first="false" data-selected="false" data-year="2025" data-venue="arXiv" data-cite="3">
+      <h2 class="paper-title"><a href="#">CODA: Coordinating the Cerebrum and Cerebellum for a Dual-Brain Computer Use Agent</a></h2>
+      <p class="paper-authors">Zeyi Sun, Yuhang Cao, Jianze Liang, Qiushi Sun, <span class="me">Ziyu Liu</span>, Zhixiong Zhang, Yuhang Zang, Xiaoyi Dong, Kai Chen, Dahua Lin, Jiaqi Wang</p>
+      <p class="paper-venue">arXiv preprint (<b>arXiv</b>), 2025</p>
+      <p class="paper-abstract">A trainable planner–executor framework for robust execution and generalisation in scientific-computing GUIs.</p>
+      <div class="paper-badges">
+        <a class="tag tag--arxiv" href="https://arxiv.org/abs/2508.20096"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2508.20096</a>
+        <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>3</span></a>
+        <a class="tag tag--gh" href="https://github.com/OpenIXCLab/CODA"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg><span>37</span></a>
+        <button class="tag tag--plain bib" data-bib="coda">BibTeX</button>
+      </div>
+    </article>
+
+    <!-- ── 2024 ───────────────────────────────────────────── -->
+    <article class="paper-card" data-first="true" data-selected="false" data-year="2024" data-venue="NeurIPS" data-cite="121">
+      <h2 class="paper-title"><a href="#">MMDU: A Multi-Turn Multi-Image Dialog Understanding Benchmark and Instruction-Tuning Dataset for LVLMs</a></h2>
+      <p class="paper-authors"><span class="me">Ziyu Liu</span>, Tao Chu, Yuhang Zang, Xilin Wei, Xiaoyi Dong, Pan Zhang, Zijian Liang, Yuanjun Xiong, Yu Qiao, Dahua Lin, Jiaqi Wang</p>
+      <p class="paper-venue">Advances in Neural Information Processing Systems (<b>NeurIPS</b>), 2024</p>
+      <p class="paper-abstract">A benchmark and 45K instruction-tuning dataset for long-context, multi-turn, multi-image conversations with LVLMs.</p>
+      <div class="paper-badges">
+        <a class="tag tag--arxiv" href="https://arxiv.org/abs/2406.11833"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2406.11833</a>
+        <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>121</span></a>
+        <a class="tag tag--gh" href="https://github.com/Liuziyu77/MMDU"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg><span>112</span></a>
+        <a class="tag tag--plain" href="#">Project</a>
+        <button class="tag tag--plain bib" data-bib="mmdu">BibTeX</button>
+      </div>
+    </article>
+
+    <article class="paper-card" data-first="false" data-selected="false" data-year="2024" data-venue="NeurIPS" data-cite="359">
+      <h2 class="paper-title"><a href="#">MMLongBench-Doc: Benchmarking Long-Context Document Understanding with Visualizations</a></h2>
+      <p class="paper-authors">Yubo Ma, Yuhang Zang, Liangyu Chen, Meiqi Chen, Yizhu Jiao, Xinze Li, Xinyuan Lu, <span class="me">Ziyu Liu</span>, Yan Ma, Xiaoyi Dong, Pan Zhang, Liangming Pan, Yu-Gang Jiang, Jiaqi Wang, Yixin Cao, Aixin Sun</p>
+      <p class="paper-venue">Advances in Neural Information Processing Systems (<b>NeurIPS</b>), 2024 — <b>Spotlight</b></p>
+      <p class="paper-abstract">A benchmark for understanding long documents containing text, tables, charts, images, and page layouts.</p>
+      <div class="paper-badges">
+        <a class="tag tag--arxiv" href="https://arxiv.org/abs/2407.01523"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2407.01523</a>
+        <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>359</span></a>
+        <a class="tag tag--gh" href="https://github.com/mayubo2333/MMLongBench-Doc"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg><span>160</span></a>
+        <button class="tag tag--plain bib" data-bib="mmlong">BibTeX</button>
+      </div>
+    </article>
+
+  </div>
+
+  <h2 class="section-heading">Technical Reports</h2>
+  <p class="lede" style="margin-top:-4px">Reports I co-authored as part of the InternLM and VLMEvalKit efforts.</p>
+
+  <article class="paper-card">
+    <h2 class="paper-title"><a href="https://arxiv.org/abs/2407.11691">VLMEvalKit: An Open-Source Toolkit for Evaluating Large Multi-Modality Models</a></h2>
+    <p class="paper-venue">Technical report, 2024–2026</p>
+    <p class="paper-abstract">A toolkit providing a unified evaluation interface for large multimodal models across dozens of benchmarks.</p>
+    <div class="paper-badges">
+      <a class="tag tag--arxiv" href="https://arxiv.org/abs/2407.11691"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2407.11691</a>
+      <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>744</span></a>
+      <a class="tag tag--gh" href="https://github.com/open-compass/VLMEvalKit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.8 6.4 20.1l1.4-6.3L3 9.5l6.4-.6Z"/></svg><span>4.5k</span></a>
+    </div>
+  </article>
+
+  <article class="paper-card">
+    <h2 class="paper-title"><a href="https://arxiv.org/abs/2603.25040">Intern-S1-Pro: Scientific Multimodal Foundation Model at Trillion Scale</a></h2>
+    <p class="paper-venue">Technical report, 2026</p>
+    <p class="paper-abstract">A trillion-scale multimodal foundation model for scientific reasoning.</p>
+    <div class="paper-badges">
+      <a class="tag tag--arxiv" href="https://arxiv.org/abs/2603.25040"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2603.25040</a>
+      <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>25</span></a>
+      <a class="tag tag--hf" href="https://huggingface.co/internlm/Intern-S1-Pro"><span class="hf-emoji">🤗</span>Model</a>
+    </div>
+  </article>
+
+  <article class="paper-card">
+    <h2 class="paper-title"><a href="https://arxiv.org/abs/2608.13505">Intern-S2-Preview: Scientific Agentic Foundation Model</a></h2>
+    <p class="paper-venue">Technical report, 2026</p>
+    <p class="paper-abstract">A scientific multimodal foundation model with stronger reasoning and long-horizon agent capabilities.</p>
+    <div class="paper-badges">
+      <a class="tag tag--arxiv" href="https://arxiv.org/abs/2608.13505"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2608.13505</a>
+      <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>10</span></a>
+      <a class="tag tag--hf" href="https://huggingface.co/internlm/Intern-S2-Preview"><span class="hf-emoji">🤗</span>Model</a>
+    </div>
+  </article>
+
+  <article class="paper-card">
+    <h2 class="paper-title"><a href="https://arxiv.org/abs/2611.21072">Sage S2.1 Flash Technical Report</a></h2>
+    <p class="paper-venue">Technical report, 2026</p>
+    <div class="paper-badges">
+      <a class="tag tag--arxiv" href="https://arxiv.org/abs/2611.21072"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2611.21072</a>
+      <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>0</span></a>
+    </div>
+  </article>
+
+  <article class="paper-card">
+    <h2 class="paper-title"><a href="https://arxiv.org/abs/2406.11739">V3Det Challenge 2024 on Vast Vocabulary and Open Vocabulary Object Detection</a></h2>
+    <p class="paper-venue">Challenge report, 2024</p>
+    <div class="paper-badges">
+      <a class="tag tag--arxiv" href="https://arxiv.org/abs/2406.11739"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>arXiv:2406.11739</a>
+      <a class="tag tag--cite" href="https://scholar.google.com/citations?user=hUrX-LMAAAAJ"><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M0 216C0 149.7 53.7 96 120 96h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V216zm256 0c0-66.3 53.7-120 120-120h8c17.7 0 32 14.3 32 32s-14.3 32-32 32h-8c-30.9 0-56 25.1-56 56v8h64c35.3 0 64 28.7 64 64v64c0 35.3-28.7 64-64 64h-64c-35.3 0-64-28.7-64-64V216z"/></svg><span>4</span></a>
+    </div>
+  </article>
+
+  <nav class="pager">
+    <a href="index.html">← Home</a>
+    <a href="opensource.html">Open Source →</a>
+  </nav>
+
+  <footer class="foot">
+    <span>Last updated: November 2026</span>
+    <span>First author is marked in blue</span>
+  </footer>
+</main>
+
+<script src="site.js"></script>
+</body>
+</html>
