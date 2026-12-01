@@ -555,16 +555,32 @@ section{margin-bottom:var(--space-3)}
 .repo__title a:hover{color:var(--primary);text-decoration:none}
 .repo p{margin:0;font-size:13px;line-height:1.6;color:var(--text-secondary);flex:1}
 
-/* one tag row, same pill metrics on every card */
+/* one tag row: every tag shares the same shape and neutral colour */
 .repo-tags{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-top:auto;padding-top:14px}
-.repo .tag{padding:3px 10px;font-size:11px;line-height:1.35}
-.repo .tag svg{width:11px;height:11px}
-.tag.role{
-  color:var(--primary);
+.repo .tag{
+  padding:3px 10px;font-size:11px;line-height:1.35;font-weight:500;
+  border-radius:20px;
   background:transparent;
+  border:1px solid var(--border);
+  color:var(--text-secondary);
+  transition:border-color .15s var(--ease),color .15s var(--ease);
+}
+.repo .tag:hover,.repo .tag:focus-visible{
+  border-color:var(--primary);color:var(--primary);background:transparent;
+}
+.repo .tag svg{width:11px;height:11px;flex:none}
+
+/* the star count carries the number, the icon stays quiet */
+.repo .tag--gh{color:var(--text-primary);font-variant-numeric:tabular-nums}
+.repo .tag--gh svg{color:var(--text-tertiary)}
+.repo .tag--gh:hover svg{color:var(--primary)}
+
+/* the one accent: my role on the project */
+.repo .tag.role{
+  color:var(--primary);
   border-color:color-mix(in srgb,var(--primary) 34%,transparent);
 }
-.tag.role:hover{background:var(--primary-light)}
+.repo .tag.role:hover{background:var(--primary-light)}
 
 .repo--lg{padding:22px;gap:18px}
 .repo--lg .repo__mark{width:52px;height:52px;border-radius:13px;font-size:19px}
