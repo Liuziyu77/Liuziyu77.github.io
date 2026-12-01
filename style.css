@@ -550,20 +550,23 @@ section{margin-bottom:var(--space-3)}
 .repo__mark--img{background:var(--surface)}
 .repo__mark img{display:block;width:100%;height:100%;object-fit:contain;padding:6px}
 .repo__body{min-width:0;flex:1;display:flex;flex-direction:column;gap:6px;align-self:stretch}
-.repo__head{display:flex;align-items:baseline;gap:10px}
-.repo__head h3{margin:0;font-size:15.5px;font-weight:500;color:var(--text-primary);letter-spacing:-.005em}
-.repo__head h3 a{color:inherit}
-.repo__head h3 a:hover{color:var(--primary);text-decoration:none}
-.stars{margin-left:auto;font-size:12.5px;color:var(--text-secondary);white-space:nowrap;font-variant-numeric:tabular-nums}
-.stars::before{content:"\2605";margin-right:5px;font-size:10.5px;color:var(--text-tertiary);vertical-align:1px}
+.repo__title{margin:0;font-size:15.5px;font-weight:500;color:var(--text-primary);letter-spacing:-.005em}
+.repo__title a{color:inherit}
+.repo__title a:hover{color:var(--primary);text-decoration:none}
 .repo p{margin:0;font-size:13px;line-height:1.6;color:var(--text-secondary);flex:1}
-.repo__meta{display:flex;flex-wrap:wrap;align-items:baseline;font-size:11.5px;color:var(--text-tertiary);margin-top:2px}
-.repo__meta > *:not(:first-child)::before{content:"\00b7";margin:0 8px;opacity:.5}
-.role{color:var(--primary);font-weight:500}
-.repo__link{color:var(--text-secondary);border-bottom:1px solid var(--border);padding-bottom:1px}
-.repo__link:hover{color:var(--primary);border-bottom-color:var(--primary);text-decoration:none}
+
+/* one tag row, same pill metrics on every card */
+.repo-tags{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-top:auto;padding-top:14px}
+.repo .tag{padding:3px 10px;font-size:11px;line-height:1.35}
+.repo .tag svg{width:11px;height:11px}
+.tag.role{
+  color:var(--primary);
+  background:transparent;
+  border-color:color-mix(in srgb,var(--primary) 34%,transparent);
+}
+.tag.role:hover{background:var(--primary-light)}
 
 .repo--lg{padding:22px;gap:18px}
 .repo--lg .repo__mark{width:52px;height:52px;border-radius:13px;font-size:19px}
-.repo--lg .repo__head h3{font-size:20px;letter-spacing:-.012em}
+.repo--lg .repo__title{font-size:20px;letter-spacing:-.012em}
 .repo--lg p{font-size:14px;line-height:1.65}
