@@ -165,10 +165,10 @@ section{margin-bottom:var(--space-3)}
 .news-list li{
   font-size:15px;line-height:1.6;color:var(--text-secondary);
   padding:8px 0;border-bottom:1px solid color-mix(in srgb,var(--border) 55%,transparent);
-  display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;
+  display:grid;grid-template-columns:82px minmax(0,1fr);gap:12px;
 }
 .news-list li:last-child{border-bottom:0}
-.news-list .yr{font-family:var(--font-mono);font-size:12px;color:var(--text-tertiary);padding-top:2px}
+.news-list .yr{font-family:var(--font-mono);font-size:11.5px;white-space:nowrap;color:var(--text-tertiary);padding-top:2px}
 .news-list b{font-weight:500;color:var(--text-primary)}
 
 /* ---------- publication controls ---------- */
@@ -330,7 +330,7 @@ section{margin-bottom:var(--space-3)}
   .nav-brand{font-size:17px}
   .profile-name{font-size:32px}
   .paper-card{padding:var(--space-3)}
-  .news-list li{grid-template-columns:54px minmax(0,1fr);gap:8px}
+  .news-list li{grid-template-columns:72px minmax(0,1fr);gap:8px}
   .list-controls{justify-content:center}
   .service-row{grid-template-columns:92px minmax(0,1fr)}
   .row-list > li{grid-template-columns:1fr;gap:2px}
@@ -582,3 +582,9 @@ section{margin-bottom:var(--space-3)}
 
 /* keep every tag on a repository card at one size */
 .repo-lg .tag{padding:3px 10px;font-size:11px}
+
+/* paper link on a repository card */
+.tag--paper{background:var(--background);border-color:var(--border);color:var(--text-secondary)}
+.tag--paper:hover,.tag--paper:focus-visible{
+  border-color:var(--primary);color:var(--primary);background:var(--primary-light);
+}
