@@ -567,8 +567,8 @@ section{margin-bottom:var(--space-3)}
 /* role labels on repository cards — same pill metrics as the other tags */
 .role{
   display:inline-flex;align-items:center;gap:5px;
-  border-radius:20px;padding:3px 10px;
-  font-size:11px;font-weight:500;line-height:1.45;letter-spacing:.01em;
+  border-radius:20px;padding:4px 10px;
+  font-size:11px;font-weight:500;line-height:1.35;letter-spacing:.01em;
   white-space:nowrap;
   color:var(--primary);
   background:var(--primary-light);
@@ -580,8 +580,9 @@ section{margin-bottom:var(--space-3)}
 }
 .repo-tags > .role{order:-1}
 
-/* keep every tag on a repository card at one size */
-.repo-lg .tag{padding:3px 10px;font-size:11px}
+/* every tag on a repository card shares one pill metric */
+.repo .tag,.repo-lg .tag{padding:4px 10px;font-size:11px;line-height:1.35}
+.repo .repo-tags,.repo-lg .repo-tags{display:flex;flex-wrap:wrap;align-items:center;gap:5px}
 
 /* paper link on a repository card */
 .tag--paper{background:var(--background);border-color:var(--border);color:var(--text-secondary)}
