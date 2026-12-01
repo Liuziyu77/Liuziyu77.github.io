@@ -325,9 +325,9 @@ section{margin-bottom:var(--space-3)}
   .section-heading,.page-title{font-size:26px}
 }
 @media (max-width:560px){
-  .nav-menu{gap:var(--space-2)}
-  .nav-link{font-size:13px}
-  .nav-brand{font-size:17px}
+  .nav-brand{display:none}
+  .nav-menu{width:100%;justify-content:space-between;gap:10px}
+  .nav-link{font-size:12.5px;white-space:nowrap;padding:6px 0}
   .profile-name{font-size:32px}
   .paper-card{padding:var(--space-3)}
   .news-list li{grid-template-columns:72px minmax(0,1fr);gap:8px}
@@ -416,21 +416,6 @@ section{margin-bottom:var(--space-3)}
 .repo-feature .stats{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:12px;font-size:13px;color:var(--text-secondary)}
 .repo-feature .stats b{color:var(--text-primary);font-weight:600}
 
-/* repo grid card v2 */
-.repo{
-  display:flex;gap:14px;align-items:flex-start;
-  border:1px solid var(--border);border-radius:var(--radius-md);
-  padding:var(--space-3);background:var(--background);
-  transition:border-color .15s var(--ease),box-shadow .15s var(--ease);
-}
-.repo:hover{border-color:var(--primary);box-shadow:var(--shadow-sm)}
-.repo__body{min-width:0;display:flex;flex-direction:column;gap:4px;align-self:stretch}
-.repo h3{margin:0;font-size:15.5px;font-weight:500;color:var(--text-primary)}
-.repo:hover h3{color:var(--primary)}
-.repo p{margin:0;font-size:13px;line-height:1.55;color:var(--text-secondary)}
-.repo .repo-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:auto;padding-top:10px}
-.repo .tag{padding:3px 9px;font-size:11px}
-
 .group-label{
   display:flex;align-items:baseline;gap:10px;margin:var(--space-4) 0 var(--space-2);
   font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;
@@ -492,38 +477,6 @@ section{margin-bottom:var(--space-3)}
   .repo-feature .mark{width:52px;height:52px;font-size:22px}
 }
 
-/* ---------- logo chips & large repo cards ---------- */
-:root{ --logo-plate:#ffffff; }
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){ --logo-plate:#eceff1; }
-}
-:root[data-theme="dark"]{ --logo-plate:#eceff1; }
-
-.logo{
-  width:46px;height:46px;border-radius:11px;flex:none;
-  display:grid;place-items:center;overflow:hidden;
-  background:var(--logo-plate);
-  border:1px solid color-mix(in srgb,var(--border) 60%,transparent);
-}
-.logo img{display:block;max-width:100%;max-height:100%;object-fit:contain;padding:7px}
-.logo--lg{width:64px;height:64px;border-radius:14px}
-.logo--lg img{padding:9px}
-
-.repo-lg{
-  display:flex;gap:20px;align-items:flex-start;
-  border:1px solid var(--border);border-radius:var(--radius-lg);
-  padding:var(--space-4);background:var(--background);
-  transition:border-color .15s var(--ease),box-shadow .15s var(--ease);
-}
-.repo-lg:hover{border-color:var(--primary);box-shadow:var(--shadow-sm)}
-.repo-lg h3{margin:0 0 4px;font-family:var(--font-display);font-size:20px;font-weight:500;color:var(--text-primary)}
-.repo-lg:hover h3{color:var(--primary)}
-.repo-lg .kicker{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-tertiary);margin-bottom:6px}
-.repo-lg p{margin:0 0 12px;font-size:14px;line-height:1.65;color:var(--text-secondary)}
-.repo-lg .stats{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:12px;font-size:13px;color:var(--text-secondary)}
-.repo-lg .stats b{color:var(--text-primary);font-weight:600}
-@media (max-width:700px){ .repo-lg{flex-direction:column;gap:14px} }
-
 /* ---------- clearer module headers ---------- */
 .group-label{
   display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;
@@ -574,17 +527,43 @@ section{margin-bottom:var(--space-3)}
   background:transparent;
   border:1px solid color-mix(in srgb,var(--primary) 34%,transparent);
 }
-.repo-tags > .role{order:-1}
 
 /* every tag on a repository card shares one pill metric */
-.repo .tag,.repo-lg .tag{padding:4px 10px;font-size:11px;line-height:1.35}
-.repo .repo-tags,.repo-lg .repo-tags{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-top:auto;padding-top:10px}
 
 /* paper link on a repository card */
-.tag--paper{background:var(--background);border-color:var(--border);color:var(--text-secondary)}
-.tag--paper:hover,.tag--paper:focus-visible{
-  border-color:var(--primary);color:var(--primary);background:var(--primary-light);
-}
 
-.repo-lg__body{min-width:0;display:flex;flex-direction:column;align-self:stretch}
-.repo-lg p{margin-bottom:0}
+
+
+/* ---------- repository cards ---------- */
+.repo{
+  display:flex;gap:14px;align-items:flex-start;
+  border:1px solid var(--border);border-radius:12px;background:var(--background);
+  padding:18px;
+  transition:border-color .15s var(--ease),box-shadow .15s var(--ease);
+}
+.repo:hover{border-color:var(--border-hover);box-shadow:var(--shadow-sm)}
+.repo__mark{
+  width:42px;height:42px;border-radius:11px;flex:none;overflow:hidden;
+  display:grid;place-items:center;
+  font-family:var(--font-display);font-size:16px;font-weight:500;line-height:1;letter-spacing:-.01em;
+}
+.repo__mark--img{background:var(--surface)}
+.repo__mark img{display:block;width:100%;height:100%;object-fit:contain;padding:6px}
+.repo__body{min-width:0;flex:1;display:flex;flex-direction:column;gap:6px;align-self:stretch}
+.repo__head{display:flex;align-items:baseline;gap:10px}
+.repo__head h3{margin:0;font-size:15.5px;font-weight:500;color:var(--text-primary);letter-spacing:-.005em}
+.repo__head h3 a{color:inherit}
+.repo__head h3 a:hover{color:var(--primary);text-decoration:none}
+.stars{margin-left:auto;font-size:12.5px;color:var(--text-secondary);white-space:nowrap;font-variant-numeric:tabular-nums}
+.stars::before{content:"\2605";margin-right:5px;font-size:10.5px;color:var(--text-tertiary);vertical-align:1px}
+.repo p{margin:0;font-size:13px;line-height:1.6;color:var(--text-secondary);flex:1}
+.repo__meta{display:flex;flex-wrap:wrap;align-items:baseline;font-size:11.5px;color:var(--text-tertiary);margin-top:2px}
+.repo__meta > *:not(:first-child)::before{content:"\00b7";margin:0 8px;opacity:.5}
+.role{color:var(--primary);font-weight:500}
+.repo__link{color:var(--text-secondary);border-bottom:1px solid var(--border);padding-bottom:1px}
+.repo__link:hover{color:var(--primary);border-bottom-color:var(--primary);text-decoration:none}
+
+.repo--lg{padding:22px;gap:18px}
+.repo--lg .repo__mark{width:52px;height:52px;border-radius:13px;font-size:19px}
+.repo--lg .repo__head h3{font-size:20px;letter-spacing:-.012em}
+.repo--lg p{font-size:14px;line-height:1.65}
